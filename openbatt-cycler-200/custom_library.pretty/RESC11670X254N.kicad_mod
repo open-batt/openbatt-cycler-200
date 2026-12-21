@@ -1,0 +1,180 @@
+(footprint "RESC11670X254N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "WSR35L000FEA")
+	(tags "Resistor")
+	(property "Reference" "R**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "298793d0-43c1-4abe-8336-bc13e06d3e70")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RESC11670X254N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "48cc3c88-1bee-492b-9a33-ad8dd8901340")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0856cec7-4d17-452d-ba4a-93724c5db7d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d94849c9-06ef-42ab-9520-db012adfed7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -3.39)
+		(end 0 3.39)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd58ed34-c51e-427d-8c74-9684f8b1aafd")
+	)
+	(fp_line
+		(start -6.775 -3.85)
+		(end 6.775 -3.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e7dca58b-5bff-4312-8cfb-d95aa45729bf")
+	)
+	(fp_line
+		(start -6.775 3.85)
+		(end -6.775 -3.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8359b6f9-990f-452e-80c3-d60ec5a12ed6")
+	)
+	(fp_line
+		(start 6.775 -3.85)
+		(end 6.775 3.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55ac682d-d8c9-40ec-aef9-3ef1880b9ef5")
+	)
+	(fp_line
+		(start 6.775 3.85)
+		(end -6.775 3.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7294e19a-7af9-4cbf-b2e7-dace9b54576c")
+	)
+	(fp_line
+		(start -5.78 -3.49)
+		(end 5.78 -3.49)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a10224e4-8da1-48b1-821e-12f2c9c7a81b")
+	)
+	(fp_line
+		(start -5.78 3.49)
+		(end -5.78 -3.49)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "199afa31-0296-4479-9c9f-96b52eb3e752")
+	)
+	(fp_line
+		(start 5.78 -3.49)
+		(end 5.78 3.49)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b7371c3-ba82-4656-a5d1-97f8ada08aa7")
+	)
+	(fp_line
+		(start 5.78 3.49)
+		(end -5.78 3.49)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c7cc88e6-0753-4cfd-86bd-d7655b009f7f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9af848af-82a8-4df7-bc96-d9e1b08539f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.65 0)
+		(size 3.75 7.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7b7a7432-aa0c-4182-9c59-768975a560ce")
+	)
+	(pad "2" smd rect
+		(at 4.65 0)
+		(size 3.75 7.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3bbfea65-9852-4183-b82f-5c3bb0dd2541")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/WSR35L000FEA.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

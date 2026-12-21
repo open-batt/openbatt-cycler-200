@@ -1,0 +1,983 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8372b0e2-5a63-4d65-97c3-fb39796fbf68")
+	(paper "A4")
+	(title_block
+		(title "OpenBatt-Cycler-200")
+		(date "2026-12-20")
+		(rev "Rev A")
+		(company "Designed by OpenBatt Team")
+		(comment 2 "More at openbatt.dev")
+		(comment 3 "Cycler (charge and discharge) up to 200W")
+		(comment 4 "Open Source Hardware Project")
+	)
+	(lib_symbols)
+	(junction
+		(at 66.04 58.42)
+		(diameter 0)
+		(color 132 0 132 1)
+		(uuid "6c08cf9a-2e35-4c2c-ac2d-942b9008c410")
+	)
+	(junction
+		(at 160.02 58.42)
+		(diameter 0)
+		(color 0 72 72 1)
+		(uuid "ab698e48-1a40-453a-90e8-249eab66fa4e")
+	)
+	(wire
+		(pts
+			(xy 60.96 58.42) (xy 66.04 58.42)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "0a14764b-60cb-48d4-b7e6-0fc5f4373280")
+	)
+	(wire
+		(pts
+			(xy 63.5 38.1) (xy 210.82 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 200 100 0 1)
+		)
+		(uuid "14c3fac3-60ad-40b5-892f-3b4b86eb1e00")
+	)
+	(wire
+		(pts
+			(xy 20.32 129.54) (xy 20.32 71.12)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "198ca71d-09ef-4efe-93db-57831c206291")
+	)
+	(wire
+		(pts
+			(xy 63.5 50.8) (xy 63.5 38.1)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 200 100 0 1)
+		)
+		(uuid "3d706d39-0464-4cec-9a10-2e4befe43479")
+	)
+	(wire
+		(pts
+			(xy 160.02 58.42) (xy 160.02 99.06)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 0 72 72 1)
+		)
+		(uuid "3fc99067-d005-4f0b-91e8-2e14f0c4e25d")
+	)
+	(wire
+		(pts
+			(xy 25.4 124.46) (xy 25.4 99.06)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "46370d1a-ce42-4bf8-993a-9ea480e1dbd4")
+	)
+	(wire
+		(pts
+			(xy 81.28 127) (xy 81.28 68.58)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "4d0cccff-49bb-477b-b477-b6e901ba6819")
+	)
+	(wire
+		(pts
+			(xy 165.1 109.22) (xy 172.72 109.22)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "55ebb4d4-fc5d-4b39-a014-6863b8b2d2f5")
+	)
+	(wire
+		(pts
+			(xy 30.48 129.54) (xy 20.32 129.54)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "5ca55913-4072-427f-9ae5-dd78fb33923d")
+	)
+	(wire
+		(pts
+			(xy 25.4 99.06) (xy 30.48 99.06)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "5dcb19a9-48b2-405d-9fd7-f61e137ca726")
+	)
+	(wire
+		(pts
+			(xy 76.2 124.46) (xy 76.2 66.04)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "5f89e740-c341-4a73-b9a1-84e4fbe412b4")
+	)
+	(wire
+		(pts
+			(xy 60.96 127) (xy 81.28 127)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "67854f04-d113-46d1-a53a-5b0f0503efa3")
+	)
+	(wire
+		(pts
+			(xy 137.16 58.42) (xy 160.02 58.42)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 0 72 72 1)
+		)
+		(uuid "7cdc194b-85f5-448d-99a6-115cdf9d5a32")
+	)
+	(wire
+		(pts
+			(xy 66.04 58.42) (xy 66.04 93.98)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "7f54bb68-568c-4c57-9f16-7ee871105714")
+	)
+	(wire
+		(pts
+			(xy 81.28 68.58) (xy 101.6 68.58)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "8f8dbefb-7981-4a0a-953b-e4ef97c2655a")
+	)
+	(wire
+		(pts
+			(xy 160.02 99.06) (xy 172.72 99.06)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 0 72 72 1)
+		)
+		(uuid "909939c9-15b6-4b47-b6e8-03e1a7bf123b")
+	)
+	(wire
+		(pts
+			(xy 60.96 132.08) (xy 165.1 132.08)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "9a037526-229e-40c4-86b0-cded19448a56")
+	)
+	(wire
+		(pts
+			(xy 76.2 66.04) (xy 101.6 66.04)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "a83c4d2b-2eb6-4414-b7a2-7d397712ae10")
+	)
+	(wire
+		(pts
+			(xy 20.32 71.12) (xy 30.48 71.12)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "acb4f821-7c69-42b4-8db7-35179dc92459")
+	)
+	(wire
+		(pts
+			(xy 60.96 124.46) (xy 76.2 124.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "aceb340d-0a55-4532-8a38-b374301dcef9")
+	)
+	(wire
+		(pts
+			(xy 210.82 38.1) (xy 210.82 99.06)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 200 100 0 1)
+		)
+		(uuid "ae9f0599-3c8f-4f2a-b953-a70d03b067fd")
+	)
+	(wire
+		(pts
+			(xy 66.04 58.42) (xy 101.6 58.42)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "aea659a3-4583-45bc-9cd4-609e0dd6a154")
+	)
+	(wire
+		(pts
+			(xy 210.82 99.06) (xy 203.2 99.06)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 200 100 0 1)
+		)
+		(uuid "b871f2a6-34e1-4ebd-b2b9-4e9f60c2e5b2")
+	)
+	(wire
+		(pts
+			(xy 71.12 121.92) (xy 71.12 63.5)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "bb37e429-fce7-476e-9462-a8e2e017c699")
+	)
+	(wire
+		(pts
+			(xy 160.02 58.42) (xy 172.72 58.42)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 0 72 72 1)
+		)
+		(uuid "bc20964e-893b-4dff-b34c-f866928424b4")
+	)
+	(wire
+		(pts
+			(xy 30.48 124.46) (xy 25.4 124.46)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "cfdac411-1873-49c5-87da-9050079dde8a")
+	)
+	(wire
+		(pts
+			(xy 165.1 132.08) (xy 165.1 109.22)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "d631ef9b-cbc8-4cdb-9c28-f17db7c53153")
+	)
+	(wire
+		(pts
+			(xy 66.04 93.98) (xy 60.96 93.98)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 132 0 132 1)
+		)
+		(uuid "df6f95de-a1aa-45a2-a1bf-3571244c08a7")
+	)
+	(wire
+		(pts
+			(xy 60.96 121.92) (xy 71.12 121.92)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "dfcd37d3-2351-4c26-aafc-6b87bd6d166a")
+	)
+	(wire
+		(pts
+			(xy 71.12 63.5) (xy 101.6 63.5)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "e6031bb2-5fa1-4007-b97e-19552951b22e")
+	)
+	(wire
+		(pts
+			(xy 60.96 50.8) (xy 63.5 50.8)
+		)
+		(stroke
+			(width 1.016)
+			(type solid)
+			(color 200 100 0 1)
+		)
+		(uuid "ee449382-12c9-4234-a913-07f65abc7a0a")
+	)
+	(wire
+		(pts
+			(xy 60.96 119.38) (xy 63.5 119.38)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "b2d700ad-a5a2-42da-8b0b-1761980b2bed")
+	)
+	(wire
+		(pts
+			(xy 63.5 119.38) (xy 63.5 101.6)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "b834956d-0827-4f9c-9570-e039d020bdeb")
+	)
+	(wire
+		(pts
+			(xy 63.5 101.6) (xy 60.96 101.6)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "122523f4-52cd-4e7a-b291-a2921bfef05f")
+	)
+	(sheet
+		(at 101.6 45.72)
+		(size 35.56 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "147f1c69-39bd-458a-838d-709a2a658eb1")
+		(property "Sheetname" "Power stage"
+			(at 101.6 45.0088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_stage.kicad_sch"
+			(at 101.6 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CE" input
+			(at 101.6 63.5 180)
+			(uuid "53c9d39b-2cf7-4406-b9b6-177328205488")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 101.6 66.04 180)
+			(uuid "c3b94326-cf1b-4fb9-8b6d-c2b9ab2d2eb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 132 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSYS" input
+			(at 101.6 58.42 180)
+			(uuid "a27ed987-26a6-42e0-b17e-b9087c57581c")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 132 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 101.6 68.58 180)
+			(uuid "c29b8c73-e017-4e00-99d0-2032c6814993")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 132 0 0 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" bidirectional
+			(at 137.16 58.42 0)
+			(uuid "e3cd1bae-f9e8-49d1-9ded-7c719292706a")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 0 72 72 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.72 93.98)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4445ce0c-3f0a-4449-bd40-3f7e4a00ba52")
+		(property "Sheetname" "Aux power"
+			(at 172.72 93.2688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "aux_power.kicad_sch"
+			(at 172.72 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PGOOD" output
+			(at 172.72 109.22 180)
+			(uuid "ed72e554-be47-4ef0-9238-acb6720dd4af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" input
+			(at 172.72 99.06 180)
+			(uuid "ed074cb3-d069-4c92-bd68-d5f8a44931fc")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 0 72 72 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VIN" input
+			(at 203.2 99.06 0)
+			(uuid "f50a8f47-7b32-4721-81f1-ebbc32c1f0ec")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 200 100 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 88.9)
+		(size 30.48 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5d35639e-1cf5-48d0-960a-0c4f64ae61b9")
+		(property "Sheetname" "Load switch"
+			(at 30.48 88.1888 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "load_switch.kicad_sch"
+			(at 30.48 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LOAD_EN" input
+			(at 30.48 99.06 180)
+			(uuid "7b9abe82-f5b9-4518-a46c-156e44ed5d60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_EN" input
+			(at 60.96 101.6 0)
+			(uuid "757514c4-6767-4fad-9f7b-6e895bc6930a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSYS" input
+			(at 60.96 93.98 0)
+			(uuid "1fe6cbf7-bb90-4f45-a208-e327d58d2b59")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 132 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.72 45.72)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7af4451b-0121-4b6c-9c5f-edb489e99488")
+		(property "Sheetname" "Battery port"
+			(at 172.72 45.0088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery.kicad_sch"
+			(at 172.72 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VBAT" bidirectional
+			(at 172.72 58.42 180)
+			(uuid "c3c733f4-4115-4ebd-bcc2-6683e4620eec")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 0 72 72 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 45.72)
+		(size 30.48 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7d53b3a7-e49b-493e-b401-4f7aca45e0f5")
+		(property "Sheetname" "Input"
+			(at 30.48 45.0088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "input.kicad_sch"
+			(at 30.48 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LM_EN" input
+			(at 30.48 71.12 180)
+			(uuid "7f454890-432a-431c-9fca-888fa009a930")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSYS" output
+			(at 60.96 58.42 0)
+			(uuid "55fb05c9-7cc5-4ec6-9915-132171c5702c")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 132 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN" output
+			(at 60.96 50.8 0)
+			(uuid "b6b1e39d-2353-4cdd-bd28-82ef262ccbb1")
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.4064)
+					(bold yes)
+					(color 200 100 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 116.84)
+		(size 30.48 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f281800d-2cb5-4b85-8c4f-7440a464cdec")
+		(property "Sheetname" "Control"
+			(at 30.48 116.1288 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.032 2.032)
+					(thickness 0.508)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "control.kicad_sch"
+			(at 30.48 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CE" output
+			(at 60.96 121.92 0)
+			(uuid "cf31aa34-b8b4-447b-b285-4d11f3f1613e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN_EN" output
+			(at 60.96 119.38 0)
+			(uuid "1430aaba-ef4a-4ee3-8a06-21d3b94eace4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "PGOOD" input
+			(at 60.96 132.08 0)
+			(uuid "e5efff62-52ec-46fc-b973-9f112234579f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "LM_EN" output
+			(at 30.48 129.54 180)
+			(uuid "b532c200-8f45-48a9-8f14-fe12cdab0d08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOAD_EN" output
+			(at 30.48 124.46 180)
+			(uuid "6b2fb1ca-483f-4e4a-8896-8f5e56834cd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 0 0 132 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 60.96 124.46 0)
+			(uuid "f2f2ff78-7abe-418b-b428-99d9fff9f20f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 132 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 60.96 127 0)
+			(uuid "2336c3b3-e9fd-4a3d-b834-e9481a685377")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(color 132 0 0 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

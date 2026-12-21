@@ -1,0 +1,13 @@
+# local backups / reports
+_backup_*/
+_erc*.rpt
+_net*.net
+*-backups/
+
+# KiCad temporary / local files
+*.bak
+*.lck
+*.kicad_prl
+.history/
+.kicad-mcp/
+fp-info-cache
