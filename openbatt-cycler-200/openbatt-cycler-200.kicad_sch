@@ -39,6 +39,17 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 101.6) (xy 60.96 101.6)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "122523f4-52cd-4e7a-b291-a2921bfef05f")
+	)
+	(wire
+		(pts
 			(xy 63.5 38.1) (xy 210.82 38.1)
 		)
 		(stroke
@@ -270,6 +281,28 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 119.38) (xy 63.5 119.38)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "b2d700ad-a5a2-42da-8b0b-1761980b2bed")
+	)
+	(wire
+		(pts
+			(xy 63.5 119.38) (xy 63.5 101.6)
+		)
+		(stroke
+			(width 0.3048)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(uuid "b834956d-0827-4f9c-9570-e039d020bdeb")
+	)
+	(wire
+		(pts
 			(xy 210.82 99.06) (xy 203.2 99.06)
 		)
 		(stroke
@@ -366,39 +399,6 @@
 			(color 200 100 0 1)
 		)
 		(uuid "ee449382-12c9-4234-a913-07f65abc7a0a")
-	)
-	(wire
-		(pts
-			(xy 60.96 119.38) (xy 63.5 119.38)
-		)
-		(stroke
-			(width 0.3048)
-			(type solid)
-			(color 0 0 132 1)
-		)
-		(uuid "b2d700ad-a5a2-42da-8b0b-1761980b2bed")
-	)
-	(wire
-		(pts
-			(xy 63.5 119.38) (xy 63.5 101.6)
-		)
-		(stroke
-			(width 0.3048)
-			(type solid)
-			(color 0 0 132 1)
-		)
-		(uuid "b834956d-0827-4f9c-9570-e039d020bdeb")
-	)
-	(wire
-		(pts
-			(xy 63.5 101.6) (xy 60.96 101.6)
-		)
-		(stroke
-			(width 0.3048)
-			(type solid)
-			(color 0 0 132 1)
-		)
-		(uuid "122523f4-52cd-4e7a-b291-a2921bfef05f")
 	)
 	(sheet
 		(at 101.6 45.72)

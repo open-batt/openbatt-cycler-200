@@ -1190,244 +1190,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "custom_library:IHLP6767GZER4R7M01"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 16.51 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "IHLP6767GZER4R7M01"
-				(at 16.51 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "custom_library:INDPM172172X700N"
-				(at 16.51 -96.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/34000/ihlp-6767gz-01.pdf"
-				(at 16.51 -196.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "VISHAY - IHLP6767GZER4R7M01 - INDUCTOR, 4.7UH, 25A, 20%, SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "7"
-				(at 16.51 -396.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Vishay"
-				(at 16.51 -496.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "IHLP6767GZER4R7M01"
-				(at 16.51 -596.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "70-IHLP6767GZER4R7M0"
-				(at 16.51 -696.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IHLP6767GZER4R7M01?qs=6luCnr706Cxfo%252BjjwluTrw%3D%3D"
-				(at 16.51 -796.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "IHLP6767GZER4R7M01"
-				(at 16.51 -896.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ihlp6767gzer4r7m01/vishay?utm_currency=USD&region=nac"
-				(at 16.51 -996.19 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "IHLP6767GZER4R7M01_1_1"
-				(arc
-					(start 5.08 0)
-					(mid 6.35 1.219)
-					(end 7.62 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 7.62 0)
-					(mid 8.89 1.219)
-					(end 10.16 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 10.16 0)
-					(mid 11.43 1.219)
-					(end 12.7 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 12.7 0)
-					(mid 13.97 1.219)
-					(end 15.24 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 0 180)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "custom_library:BQ25758RRVR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2251,6 +2013,466 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "custom_library:IHLP6767GZER4R7M01"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 16.51 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "IHLP6767GZER4R7M01"
+				(at 16.51 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "custom_library:INDPM172172X700N"
+				(at 16.51 -96.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/34000/ihlp-6767gz-01.pdf"
+				(at 16.51 -196.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "VISHAY - IHLP6767GZER4R7M01 - INDUCTOR, 4.7UH, 25A, 20%, SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "7"
+				(at 16.51 -396.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Vishay"
+				(at 16.51 -496.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "IHLP6767GZER4R7M01"
+				(at 16.51 -596.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "70-IHLP6767GZER4R7M0"
+				(at 16.51 -696.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Dale/IHLP6767GZER4R7M01?qs=6luCnr706Cxfo%252BjjwluTrw%3D%3D"
+				(at 16.51 -796.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "IHLP6767GZER4R7M01"
+				(at 16.51 -896.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ihlp6767gzer4r7m01/vishay?utm_currency=USD&region=nac"
+				(at 16.51 -996.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "IHLP6767GZER4R7M01_1_1"
+				(arc
+					(start 5.08 0)
+					(mid 6.35 1.219)
+					(end 7.62 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 7.62 0)
+					(mid 8.89 1.219)
+					(end 10.16 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 10.16 0)
+					(mid 11.43 1.219)
+					(end 12.7 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 12.7 0)
+					(mid 13.97 1.219)
+					(end 15.24 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "custom_library:MF50100V1-1000U-A99"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 3.81 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "Fan 50mm"
+				(at 3.81 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "custom_library:MF50100V1-1000U-A99"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "50x50x10mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Fan Motor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "PinHeader*P2.54mm* TerminalBlock*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MF50100V1-1000U-A99_0_1"
+				(arc
+					(start 0 0)
+					(mid 0.5988 -2.286)
+					(end 0 -4.572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid -0.0298 -2.4174)
+					(end -1.524 -4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid -2.286 -0.5988)
+					(end -4.572 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid -2.4174 0.0298)
+					(end -4.318 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 4.572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 2.4174 -0.0298)
+					(end 4.318 -1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 2.286 0.5988)
+					(end 4.572 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.0324 2.4156)
+					(end 1.524 4.318)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid -0.5988 2.286)
+					(end 0 4.572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -4559,7 +4781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07e63e43-eb0b-4548-b8de-2c7a5309db90")
-		(property "Reference" "#PWR001"
+		(property "Reference" "#PWR026"
 			(at 165.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4618,7 +4840,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR001")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -4635,7 +4857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0945bb62-5bed-408d-970c-62db0f1269d6")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR01"
 			(at 39.37 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4694,7 +4916,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR020")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -4711,7 +4933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0be5af3a-cec1-4d97-860a-71c34a1395f4")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 235.966 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4795,7 +5017,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -4812,7 +5034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12182965-d731-42f4-85af-e301bcda27ab")
-		(property "Reference" "Q2"
+		(property "Reference" "Q3"
 			(at 168.275 82.931 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4900,7 +5122,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "Q2")
+					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -4917,7 +5139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1502ce19-162f-440c-869a-d3ec702121ef")
-		(property "Reference" "C8"
+		(property "Reference" "C32"
 			(at 242.57 202.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +5224,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C8")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -5019,7 +5241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "162feea3-405b-4ef9-bff2-8abfe28f3cee")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR025"
 			(at 336.55 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5078,7 +5300,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR019")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -5095,7 +5317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a2b11e0-3b08-4082-84ad-868902232e7d")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR014"
 			(at 133.35 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5154,7 +5376,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR010")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5273,7 +5495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d4578c4-f43e-4a78-a7c7-91ce3befc275")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 266.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5333,7 +5555,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -5350,7 +5572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1df2edfc-c9c6-429e-8cb8-000e9743f12c")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR035"
 			(at 175.26 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -5410,7 +5632,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR028")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -5427,7 +5649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22b6b625-5fad-45a4-8401-8152dbdf5aba")
-		(property "Reference" "C52"
+		(property "Reference" "C25"
 			(at 296.926 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5511,7 +5733,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C52")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -5528,7 +5750,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2471cc55-5df9-41b0-be91-a0ec29f317f5")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR034"
 			(at 165.1 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -5588,7 +5810,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR029")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -5605,7 +5827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "264584bc-ba2a-4734-85ae-5e3737a2e004")
-		(property "Reference" "C22"
+		(property "Reference" "C21"
 			(at 256.54 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5910,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C22")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -5705,7 +5927,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b5efd8e-495c-4101-b4ae-a6884c13dd05")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR020"
 			(at 269.24 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5764,7 +5986,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR016")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5781,7 +6003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d5f40ca-9faf-47a0-bb59-9ce03fd1c41f")
-		(property "Reference" "C10"
+		(property "Reference" "C31"
 			(at 249.555 185.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5866,7 +6088,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C10")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -5883,7 +6105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ddfddec-abf8-4ba4-bb8d-47a661807ed6")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 246.38 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5943,7 +6165,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -5960,7 +6182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e9b8460-6191-4353-b2a4-3703c3c7b59a")
-		(property "Reference" "Q3"
+		(property "Reference" "Q4"
 			(at 219.075 82.931 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6048,7 +6270,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "Q3")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -6065,7 +6287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2eebf345-8909-464b-9b2c-57c0f973ffc2")
-		(property "Reference" "C36"
+		(property "Reference" "C5"
 			(at 311.404 34.544 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6150,7 +6372,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C36")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6167,7 +6389,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31e191c1-a3e3-4143-9703-88807538bad3")
-		(property "Reference" "#PWR0950"
+		(property "Reference" "#PWR036"
 			(at 276.86 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -6227,7 +6449,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR0950")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -6244,7 +6466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38922280-7b44-4a30-9a79-64d59a6a0693")
-		(property "Reference" "C49"
+		(property "Reference" "C10"
 			(at 69.088 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6329,7 +6551,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C49")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6346,7 +6568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e2c794c-9af5-44d9-9b36-bc30950b56c2")
-		(property "Reference" "#PWR007"
+		(property "Reference" "#PWR011"
 			(at 102.87 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +6627,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR007")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6422,7 +6644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4046613e-7c67-4064-8b27-1df61662e59d")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 182.88 114.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6718,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R8")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6513,7 +6735,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43afdb28-efd0-4288-b51d-5bc38cf66b79")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR015"
 			(at 143.51 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6572,7 +6794,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR011")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6589,7 +6811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4529f3e4-419f-4966-b51a-c123ccf242a9")
-		(property "Reference" "#PWR003"
+		(property "Reference" "#PWR05"
 			(at 30.48 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6648,7 +6870,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR003")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -6665,7 +6887,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "49b59990-2d87-436e-809b-54b5bbde82a9")
-		(property "Reference" "R50"
+		(property "Reference" "R11"
 			(at 259.08 173.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6739,7 +6961,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R50")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -6756,7 +6978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b343325-8fd4-46de-91b2-56ab533a58ed")
-		(property "Reference" "C14"
+		(property "Reference" "C9"
 			(at 46.99 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +7063,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C14")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -6858,7 +7080,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bc1458c-1b6d-4228-b759-08ed235192a2")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 63.754 34.544 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6943,7 +7165,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -6960,7 +7182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e570b7d-2894-4f49-bd2b-3ca687600da6")
-		(property "Reference" "C18"
+		(property "Reference" "C15"
 			(at 120.65 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7043,7 +7265,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C18")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -7268,7 +7490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54b979a6-309a-476f-b8bb-79aceb0212bd")
-		(property "Reference" "R10"
+		(property "Reference" "R9"
 			(at 199.39 127.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7342,7 +7564,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R10")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -7359,7 +7581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "579c71e1-afd6-4d7c-9166-f510d498a745")
-		(property "Reference" "C28"
+		(property "Reference" "C18"
 			(at 225.044 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7442,7 +7664,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C28")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -7459,7 +7681,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5836393f-3242-4eac-b01b-7f068fbca85c")
-		(property "Reference" "R48"
+		(property "Reference" "R4"
 			(at 318.77 44.831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7533,7 +7755,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R48")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -7550,7 +7772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "595d367f-86ec-4db8-a96a-43a1ea7b8dfb")
-		(property "Reference" "C17"
+		(property "Reference" "C14"
 			(at 110.236 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7633,7 +7855,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C17")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -7650,7 +7872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a3bdfa8-793b-43ce-a2c9-3c5020048533")
-		(property "Reference" "#PWR009"
+		(property "Reference" "#PWR013"
 			(at 123.19 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7709,7 +7931,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR009")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7726,7 +7948,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c35823c-0340-43f1-81c3-199904741bd2")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR018"
 			(at 248.92 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7785,7 +8007,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR014")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7802,7 +8024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e66ffad-e358-4188-aeb4-3936b03f6e56")
-		(property "Reference" "C9"
+		(property "Reference" "C30"
 			(at 270.51 173.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +8109,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C9")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -7904,7 +8126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6106c130-28b9-4f3b-983a-085668772e3a")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR024"
 			(at 326.39 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7963,7 +8185,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR018")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -7980,7 +8202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64dddeae-8620-4612-98af-3031310d9085")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR019"
 			(at 259.08 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -8039,7 +8261,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR015")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -8056,7 +8278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65376ca8-97ba-4319-9754-b96f9a7d471f")
-		(property "Reference" "C11"
+		(property "Reference" "C28"
 			(at 163.83 114.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8141,7 +8363,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C11")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -8158,7 +8380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69ac4cf4-4cd0-4d4d-beea-3706567e59b9")
-		(property "Reference" "R49"
+		(property "Reference" "R16"
 			(at 218.44 216.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8244,7 +8466,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R49")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -8261,7 +8483,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c5ca36a-9984-4dff-8539-018f65dd389c")
-		(property "Reference" "C50"
+		(property "Reference" "C11"
 			(at 79.248 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8346,7 +8568,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C50")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -8363,7 +8585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e574776-a12d-44c0-b5af-e872e37b09a1")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR038"
 			(at 251.46 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8423,7 +8645,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR034")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -8440,7 +8662,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "754af21e-8034-4f94-9be6-083e4db00e56")
-		(property "Reference" "#PWR004"
+		(property "Reference" "#PWR06"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -8499,7 +8721,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR004")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8516,7 +8738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75722017-8c42-4adc-8d94-143bf2016053")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR039"
 			(at 215.9 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8576,7 +8798,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR031")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -8593,7 +8815,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "781f0fac-8a53-4e27-8094-98a773833396")
-		(property "Reference" "R16"
+		(property "Reference" "R12"
 			(at 162.56 180.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8667,7 +8889,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R16")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -8684,7 +8906,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b319589-38f4-48e6-a259-3558fd498941")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR028"
 			(at 160.02 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8744,7 +8966,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR025")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8761,7 +8983,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80abf226-036b-48f6-a8f1-217641522702")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR037"
 			(at 185.42 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -8821,7 +9043,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR027")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -8838,7 +9060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82885cf7-ead0-42aa-824f-d37bc886f33f")
-		(property "Reference" "C27"
+		(property "Reference" "C17"
 			(at 140.97 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8921,7 +9143,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C27")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -8938,7 +9160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82cef52e-d1f1-414d-b1bd-33c4952f8b6c")
-		(property "Reference" "C19"
+		(property "Reference" "C16"
 			(at 130.81 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,7 +9243,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C19")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -9038,7 +9260,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85a0215d-2a2e-4b5a-a512-2c7636d03fcd")
-		(property "Reference" "R7"
+		(property "Reference" "R15"
 			(at 264.16 190.754 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9110,7 +9332,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R7")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -9127,7 +9349,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89549f8c-70ea-4050-ad55-b17d4f2c76b9")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR029"
 			(at 190.5 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9187,7 +9409,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR024")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9204,7 +9426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c01b4cf-9ab2-493b-aa81-467a391dba2f")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR02"
 			(at 87.63 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9263,7 +9485,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR021")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -9280,7 +9502,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90e84784-8237-4f3e-a8f7-c4209c23bae6")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR017"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9561,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR013")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9462,7 +9684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9417792e-72c1-40f5-9f80-4083f870ebf6")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR03"
 			(at 287.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9521,7 +9743,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR046")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -9538,7 +9760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "972854bb-1e48-4e02-aca2-ab7839b9e6bd")
-		(property "Reference" "C2"
+		(property "Reference" "C1"
 			(at 48.26 44.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9621,7 +9843,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -9638,7 +9860,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa4883c4-404c-4b16-87a5-82358652d808")
-		(property "Reference" "C23"
+		(property "Reference" "C22"
 			(at 266.7 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9721,7 +9943,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C23")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -9738,7 +9960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa704294-8aef-43c3-8555-0b2c2bdff8f6")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR016"
 			(at 228.6 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9797,7 +10019,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR012")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9814,7 +10036,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac4f5a5d-8c92-4d0e-aaf8-fd0013fa331a")
-		(property "Reference" "R38"
+		(property "Reference" "R3"
 			(at 303.53 44.831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9888,7 +10110,104 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R38")
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:MF50100V1-1000U-A99")
+		(at 189.23 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac67ab4a-d69c-4026-94f4-80566e0120a4")
+		(property "Reference" "M3"
+			(at 195.58 39.751 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan 50mm"
+			(at 195.58 41.529 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:MF50100V1-1000U-A99_horizontal"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "50x50x10mm"
+			(at 189.23 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
+					(reference "M3")
 					(unit 1)
 				)
 			)
@@ -10008,7 +10327,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "affe7095-2a42-47da-a4b9-03c2ae8f756a")
-		(property "Reference" "C15"
+		(property "Reference" "C12"
 			(at 89.408 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10093,7 +10412,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C15")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -10110,7 +10429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1594845-1dad-497d-8d4e-5d3dd65e61fa")
-		(property "Reference" "R9"
+		(property "Reference" "R8"
 			(at 182.88 122.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10184,7 +10503,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R9")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -10201,7 +10520,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1700e49-69ff-44de-8f48-d3f4b60b422f")
-		(property "Reference" "R15"
+		(property "Reference" "R10"
 			(at 167.64 173.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10275,7 +10594,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R15")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -10292,7 +10611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2c30f4b-c3a8-4cc1-ade1-742589a4afc6")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR033"
 			(at 152.4 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -10352,7 +10671,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR030")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -10369,7 +10688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b58775b9-2121-478e-a2fb-0d2ecf9e2bae")
-		(property "Reference" "C25"
+		(property "Reference" "C26"
 			(at 324.104 63.246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10455,7 +10774,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C25")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -10472,7 +10791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b96028a5-f3ee-45c6-ba80-5398fe92041e")
-		(property "Reference" "#PWR002"
+		(property "Reference" "#PWR027"
 			(at 215.9 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10531,7 +10850,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR002")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10548,7 +10867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bce2d764-d20a-4877-8484-10dd017d749c")
-		(property "Reference" "#PWR0902"
+		(property "Reference" "#PWR09"
 			(at 82.55 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10607,7 +10926,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR0902")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -10624,7 +10943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0f971bc-e20b-4eae-92a9-2ab1f77c1a6f")
-		(property "Reference" "C48"
+		(property "Reference" "C6"
 			(at 327.41 44.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10709,7 +11028,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C48")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -10903,7 +11222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3f48e21-9c28-4169-800f-7217a248a207")
-		(property "Reference" "R4"
+		(property "Reference" "R2"
 			(at 71.12 44.831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10977,7 +11296,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -10994,7 +11313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "caa884ff-9aae-45c0-8b81-8602cf8b3677")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 182.88 185.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11068,7 +11387,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -11085,7 +11404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cbbd7c20-816e-4bb5-b4a4-87a319d87357")
-		(property "Reference" "C24"
+		(property "Reference" "C23"
 			(at 275.082 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11170,7 +11489,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C24")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -11187,7 +11506,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd43842d-65ac-4532-bd7d-5785b7e1ce72")
-		(property "Reference" "C13"
+		(property "Reference" "C8"
 			(at 37.338 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11270,7 +11589,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C13")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -11287,7 +11606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d61d6bf6-d975-4a70-9597-cea1a5ec53cd")
-		(property "Reference" "C21"
+		(property "Reference" "C20"
 			(at 246.38 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11370,7 +11689,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C21")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -11387,7 +11706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7171119-d87d-467c-8989-6bbdd6865d70")
-		(property "Reference" "Q4"
+		(property "Reference" "Q2"
 			(at 213.36 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11473,7 +11792,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "Q4")
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -11490,7 +11809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "daa5cadf-65e9-4c7e-a7ca-30a6272fd1f1")
-		(property "Reference" "R3"
+		(property "Reference" "R1"
 			(at 55.88 44.831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11564,7 +11883,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -11581,7 +11900,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dabe8a52-9268-4d7c-8354-f77063124dbf")
-		(property "Reference" "#PWR006"
+		(property "Reference" "#PWR010"
 			(at 92.71 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11640,7 +11959,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR006")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -11657,7 +11976,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df8a0c2f-a8aa-435c-9193-a3bcb9edec8f")
-		(property "Reference" "C35"
+		(property "Reference" "C4"
 			(at 294.64 44.704 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11740,7 +12059,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C35")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -11757,7 +12076,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e033d16d-2129-4ea8-a4d6-be48c29ba5e1")
-		(property "Reference" "C16"
+		(property "Reference" "C13"
 			(at 99.568 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11840,7 +12159,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C16")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -11857,7 +12176,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ba7925-d877-46aa-8792-50e2b76947ca")
-		(property "Reference" "#PWR005"
+		(property "Reference" "#PWR07"
 			(at 52.07 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11916,7 +12235,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR005")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -11933,7 +12252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3a9421a-1e32-43a8-a99e-4fbda913ed4d")
-		(property "Reference" "C7"
+		(property "Reference" "C29"
 			(at 250.19 160.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12018,7 +12337,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C7")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -12035,7 +12354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e43012b8-be01-4e49-867c-1d3ebf0dbea4")
-		(property "Reference" "#PWR0903"
+		(property "Reference" "#PWR022"
 			(at 289.56 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12094,7 +12413,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR0903")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12111,7 +12430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e568d914-3eee-4a70-afbd-79cef6a125f8")
-		(property "Reference" "R21"
+		(property "Reference" "R5"
 			(at 63.754 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12195,7 +12514,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R21")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -12212,7 +12531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e782c5eb-2997-4205-993a-ee79baf0f52a")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR04"
 			(at 335.28 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12271,7 +12590,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR052")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -12288,7 +12607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed9d6988-32ef-4717-b428-c16043dc6b21")
-		(property "Reference" "#PWR0904"
+		(property "Reference" "#PWR023"
 			(at 299.72 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12347,7 +12666,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR0904")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -12364,7 +12683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0e1badf-f456-436a-90b8-6bb97d00f319")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 172.72 183.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12438,7 +12757,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -12455,7 +12774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3dd87e6-5d5e-4f31-968d-a26d57d0bc87")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR021"
 			(at 279.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12514,7 +12833,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR017")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -12531,7 +12850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4f84aae-f4cf-4fa7-a11c-e625f6a10dd5")
-		(property "Reference" "#PWR0901"
+		(property "Reference" "#PWR08"
 			(at 72.39 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12590,7 +12909,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR0901")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -12607,7 +12926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4fb2f55-ba4f-4268-aea7-e2d78aafeed4")
-		(property "Reference" "C12"
+		(property "Reference" "C7"
 			(at 28.194 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12693,7 +13012,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C12")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -12710,7 +13029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fbe3bf2c-39a6-4d9f-bc26-f5c7d2c90118")
-		(property "Reference" "C51"
+		(property "Reference" "C24"
 			(at 286.766 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12794,7 +13113,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C51")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -12811,7 +13130,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd17549b-135d-41c1-a2f2-944bf0ec7f5f")
-		(property "Reference" "C26"
+		(property "Reference" "C27"
 			(at 331.978 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12896,7 +13215,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "C26")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -12913,7 +13232,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fde33c85-083c-43e4-8cad-5bd63030c7df")
-		(property "Reference" "#PWR008"
+		(property "Reference" "#PWR012"
 			(at 113.03 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12972,7 +13291,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR008")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -12989,7 +13308,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe3c8a3e-ac6d-4116-85d9-4eebd7b73065")
-		(property "Reference" "R39"
+		(property "Reference" "R6"
 			(at 311.404 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,7 +13392,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "R39")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -13090,7 +13409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff721467-7d2c-4858-bee0-ee5cd812762b")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR030"
 			(at 180.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -13150,7 +13469,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/147f1c69-39bd-458a-838d-709a2a658eb1"
-					(reference "#PWR026")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)

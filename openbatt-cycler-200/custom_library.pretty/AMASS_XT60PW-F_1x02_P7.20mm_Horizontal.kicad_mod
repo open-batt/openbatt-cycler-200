@@ -17,7 +17,7 @@
 		)
 	)
 	(property "Value" "AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
-		(at -3.6 7.5 0)
+		(at -3.6 4 0)
 		(layer "F.Fab")
 		(uuid "60ff6322-62e2-4602-9bc0-7a0f0a5ecfbf")
 		(effects
@@ -287,30 +287,6 @@
 		)
 		(layer "F.Fab")
 		(uuid "a24ce0e2-fdd3-4e6a-b754-5dee9713dd27")
-	)
-	(fp_text user "-"
-		(at 0 3.5 0)
-		(layer "F.SilkS")
-		(uuid "3f43d730-2a73-49fe-9672-32428e7f5b49")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-		)
-	)
-	(fp_text user "+"
-		(at -7.25 3.25 0)
-		(layer "F.SilkS")
-		(uuid "9186dae5-6dc3-4744-9f90-e697559c6ac8")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-		)
 	)
 	(fp_text user "${REFERENCE}"
 		(at -3.6 -3.6 0)

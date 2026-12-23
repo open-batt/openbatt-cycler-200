@@ -3192,7 +3192,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MF50101V1-1000U-A99"
+	(symbol "MF50100V1-1000U-A99"
 		(pin_numbers
 			(hide yes)
 		)
@@ -3220,7 +3220,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "custom_library:fan_MF50101V1-1000U-A99"
+		(property "Footprint" "custom_library:MF50100V1-1000U-A99"
 			(at 0 -1.27 0)
 			(effects
 				(font
@@ -3238,7 +3238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Fan without PWM or tach, alternative symbol"
+		(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3247,7 +3247,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MF50101V1-1000U-A99"
+		(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3283,7 +3283,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "MF50101V1-1000U-A99_0_1"
+		(symbol "MF50100V1-1000U-A99_0_1"
 			(arc
 				(start 0 0)
 				(mid 0.5988 -2.286)

@@ -1,0 +1,143 @@
+(footprint "MF50100V1-1000U-A99_horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "FAN"
+		(at -1 -7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ffb61d1a-1eeb-4606-8bb2-c4072d6ae299")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MF50100V1-1000U-A99"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b27dcba-5a0d-417e-b1b0-e204620fe8d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd2db078-f33d-418b-92e2-ede6b15fb912")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbb6957b-94c5-4ee7-8f32-d0b75920ef18")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -25 25)
+		(end -25 -25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43636df8-3f16-4cfb-a39d-77be1c3b7d43")
+	)
+	(fp_line
+		(start 25 -25)
+		(end -25 -25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13807cc9-6da7-46dd-833c-f2157b644502")
+	)
+	(fp_line
+		(start 25 -25)
+		(end 25 25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "684f8f8b-91b1-494e-baf3-3fde67d1c450")
+	)
+	(fp_line
+		(start 25 25)
+		(end -25 25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7b334d3-fb6c-484e-953c-7fdebb1e75db")
+	)
+	(pad "1" thru_hole circle
+		(at -20 -20)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "350b9455-9b39-4484-af2c-74e0cb091d1c")
+	)
+	(pad "1" thru_hole circle
+		(at -20 20)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b552f86f-8767-4bbb-a9cc-295e9dff5ed3")
+	)
+	(pad "1" thru_hole circle
+		(at 20 -20)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "839b25de-39e0-4753-a115-e84256d571b7")
+	)
+	(pad "1" thru_hole circle
+		(at 20 20)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "92997e61-dcf5-48cc-bf4d-3fd2985bd5bb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/MF50100V1-1000U-A99.stp"
+		(offset
+			(xyz 0 0 20)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)

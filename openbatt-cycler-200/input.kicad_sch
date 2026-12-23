@@ -14,7 +14,7 @@
 		(comment 4 "Open Source Hardware Project")
 	)
 	(lib_symbols
-		(symbol "Connector:Screw_Terminal_01x02"
+		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -22,22 +22,16 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Screw_Terminal_01x02"
+			(property "Value" "Conn_01x02"
 				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -46,60 +40,50 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "ki_keywords" "screw terminal"
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(symbol "Screw_Terminal_01x02_1_1"
+			(symbol "Conn_01x02_1_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 1.27 -3.81)
@@ -111,10 +95,9 @@
 						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -123,56 +106,9 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -2548,7 +2484,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05453965-6b60-4ac3-b813-15e6071ddf1c")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR048"
 			(at 114.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2608,7 +2544,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR044")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -2625,7 +2561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2526d19c-86f9-45a2-8d5d-73e13eac5478")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR044"
 			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2685,7 +2621,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR043")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -2805,7 +2741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2adee7b2-1467-40d9-b874-367a099566ec")
-		(property "Reference" "C29"
+		(property "Reference" "C33"
 			(at 90.17 57.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2890,7 +2826,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "C29")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -2984,7 +2920,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e335bfb-e463-4dda-b7c5-ba5f7432ce72")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR041"
 			(at 66.04 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3044,7 +2980,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR038")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -3061,7 +2997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f82581a-902e-4001-a9fe-8bb7ccb9bcaf")
-		(property "Reference" "C31"
+		(property "Reference" "C36"
 			(at 115.57 93.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3147,7 +3083,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "C31")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -3256,7 +3192,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a7970aa-975c-44c6-8ddc-f3d1956a38da")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR042"
 			(at 86.36 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3316,7 +3252,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR039")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -3333,7 +3269,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ef9fe22-f787-46c4-a495-a8a62b75f17c")
-		(property "Reference" "C30"
+		(property "Reference" "C35"
 			(at 130.81 86.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3419,7 +3355,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "C30")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -3436,7 +3372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "827308e0-ea0d-4992-9dff-088d71e7c641")
-		(property "Reference" "C32"
+		(property "Reference" "C37"
 			(at 118.11 112.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +3458,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "C32")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -3744,7 +3680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1ee5373-c796-4bb2-bd45-a0a9e7f025f5")
-		(property "Reference" "R18"
+		(property "Reference" "R17"
 			(at 59.69 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3816,7 +3752,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "R18")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -3833,7 +3769,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b430983e-d3fe-4c7b-a23e-982a623ac66a")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR046"
 			(at 48.26 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3893,7 +3829,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR042")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -4043,7 +3979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd95a260-7196-45c8-be96-cc3021b63d06")
-		(property "Reference" "R17"
+		(property "Reference" "R18"
 			(at 116.84 104.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4117,7 +4053,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "R17")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4238,7 +4174,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7d12e44-ee17-4b5f-a2f5-be190c6de181")
-		(property "Reference" "C33"
+		(property "Reference" "C34"
 			(at 161.29 57.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4259,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "C33")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -4340,7 +4276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da63df5c-cc34-4b7a-902e-7cafebc2bfe5")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR043"
 			(at 157.48 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4400,7 +4336,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR040")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -4509,7 +4445,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edd20c8c-4c44-4c04-a83b-72138ab419fd")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR047"
 			(at 55.88 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4569,14 +4505,14 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR041")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Connector_Generic:Conn_01x02")
 		(at 25.4 53.34 180)
 		(unit 1)
 		(body_style 1)
@@ -4606,7 +4542,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "custom_library:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
 			(at 25.4 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4687,7 +4623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd7fe107-62db-47f2-97db-c4a45b227b0b")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR040"
 			(at 33.02 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4747,7 +4683,7 @@
 		(instances
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/7d53b3a7-e49b-493e-b401-4f7aca45e0f5"
-					(reference "#PWR037")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
