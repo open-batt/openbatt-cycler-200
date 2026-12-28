@@ -3456,7 +3456,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 71.12 91.06 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -4224,7 +4224,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 195.58 68.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4327,7 +4327,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 139.7 93.6 0)
 			(show_name no)
 			(do_not_autoplace no)

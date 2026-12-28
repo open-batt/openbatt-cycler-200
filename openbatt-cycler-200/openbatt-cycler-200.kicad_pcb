@@ -3698,7 +3698,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6499,7 +6499,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7087,7 +7087,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12481,7 +12481,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12667,7 +12667,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16576,7 +16576,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "100"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19497,7 +19497,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20658,7 +20658,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21755,7 +21755,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25302,7 +25302,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26046,7 +26046,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26819,7 +26819,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27716,7 +27716,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30339,7 +30339,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31096,7 +31096,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")

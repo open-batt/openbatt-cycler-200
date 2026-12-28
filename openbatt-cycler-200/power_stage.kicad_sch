@@ -6390,7 +6390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 250.19 196.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6742,7 +6742,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 80.772 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8012,7 +8012,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 72.39 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8483,7 +8483,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -10547,7 +10547,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 82.55 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11900,7 +11900,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 49.53 46.482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12661,7 +12661,7 @@
 	)
 	(symbol
 		(lib_id "custom_library:MF50100V1-1000U-A99")
-		(at 127 255.27 0)
+		(at 138.43 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12671,7 +12671,7 @@
 		(dnp no)
 		(uuid "ac67ab4a-d69c-4026-94f4-80566e0120a4")
 		(property "Reference" "M3"
-			(at 133.35 254.381 0)
+			(at 144.78 239.141 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12682,7 +12682,7 @@
 			)
 		)
 		(property "Value" "Fan 50mm"
-			(at 133.35 256.159 0)
+			(at 144.78 240.919 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12693,7 +12693,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:MF50100V1-1000U-A99_horizontal"
-			(at 127 255.27 0)
+			(at 138.43 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12704,7 +12704,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 255.27 0)
+			(at 138.43 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12715,7 +12715,7 @@
 			)
 		)
 		(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
-			(at 127 255.27 0)
+			(at 138.43 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12726,7 +12726,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
-			(at 127 255.27 0)
+			(at 138.43 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12737,7 +12737,7 @@
 			)
 		)
 		(property "Package" "50x50x10mm"
-			(at 127 255.27 0)
+			(at 138.43 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12924,7 +12924,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 92.71 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13617,7 +13617,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 329.69 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14862,7 +14862,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 295.91 46.482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15139,7 +15139,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 100V"
 			(at 257.81 154.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16064,7 +16064,7 @@
 				)
 			)
 		)
-		(property "Package" "Electrolytic 10x10.5 mm"
+		(property "Package" "Electrolytic 10x13 mm"
 			(at 30.48 66.04 0)
 			(hide yes)
 			(show_name no)
