@@ -1,0 +1,92 @@
+(footprint "Nut_M3_Hex"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "M3 hex nut 5.5 mm AF x 2.4 mm, 3D only (no pads)")
+	(tags "screw nut hardware M3")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6b39a69-23b0-49f7-ae0a-6b8f30b36fa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Nut_M3_Hex"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b536f37-1294-4e46-b609-ba777e61b3c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84ca9e2d-3df6-45ae-a983-83de11d26be0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0db42aab-9fe2-48ab-bcb0-03e62433bf28")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files allow_missing_courtyard)
+	(fp_poly
+		(pts
+			(xy 3.1750 0.0000) (xy 1.5875 2.7496) (xy -1.5875 2.7496) (xy -3.1750 0.0000) (xy -1.5875 -2.7496) (xy 1.5875 -2.7496)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b80c7b62-a5f0-4995-968b-b5d007f6437d")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.5 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c28376be-5514-4742-a04d-885f5a398919")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/nut_M3_hex.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

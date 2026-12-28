@@ -1,0 +1,138 @@
+(footprint "24437"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Mounting Hardware, inside through hole M3, height 20, Keystone 24437, B.Cu keepout r4.0 for screw head (https://www.we-online.com/components/products/datasheet/9774100360R.pdf), generated with kicad-footprint-generator")
+	(tags "Mounting M3 standoff 20mm 24437")
+	(property "Reference" "REF**"
+		(at 0 -4.65 0)
+		(layer "F.SilkS")
+		(uuid "26cc2bd7-872b-4611-936e-f746238939d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "24437"
+		(at 0 4.65 0)
+		(layer "F.Fab")
+		(uuid "3e0c1f8b-b21c-476f-9b51-4b5ca3ed9248")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "374c39f9-e006-4a8b-b04b-be462eb03671")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7bba38d6-033c-4d8c-8317-52998318912b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd allow_soldermask_bridges)
+	(fp_circle
+		(center 0 0)
+		(end 2.6 2.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ffdefbac-d514-4d38-93bf-bedbcfd2a3f9")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.6 2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "8ef5787a-2bae-4771-a51c-f33df55545db")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "94b5ec51-8348-4ce6-8ab9-bba0538e281f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 6 6)
+		(drill 3.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4b4274e2-559c-4491-8128-9e92ebdcc738")
+	)
+	(zone
+		(layers "B.Cu")
+		(uuid "f8ebf33e-9d00-4ec3-a140-9932b4f09aa0")
+		(name "screw head keepout")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 4.0194 0.0000) (xy 3.9421 0.7841) (xy 3.7134 1.5381) (xy 3.3420 2.2330) (xy 2.8421 2.8421) (xy 2.2330 3.3420) (xy 1.5381 3.7134) (xy 0.7841 3.9421) (xy 0.0000 4.0194) (xy -0.7841 3.9421) (xy -1.5381 3.7134) (xy -2.2330 3.3420) (xy -2.8421 2.8421) (xy -3.3420 2.2330) (xy -3.7134 1.5381) (xy -3.9421 0.7841) (xy -4.0194 0.0000) (xy -3.9421 -0.7841) (xy -3.7134 -1.5381) (xy -3.3420 -2.2330) (xy -2.8421 -2.8421) (xy -2.2330 -3.3420) (xy -1.5381 -3.7134) (xy -0.7841 -3.9421) (xy -0.0000 -4.0194) (xy 0.7841 -3.9421) (xy 1.5381 -3.7134) (xy 2.2330 -3.3420) (xy 2.8421 -2.8421) (xy 3.3420 -2.2330) (xy 3.7134 -1.5381) (xy 3.9421 -0.7841)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/standoff_hex_M3x20mm_24437.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

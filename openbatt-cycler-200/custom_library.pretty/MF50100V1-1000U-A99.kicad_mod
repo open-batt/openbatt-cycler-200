@@ -7,7 +7,7 @@
 		(at -1 -7 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "7a185af8-892a-4a43-b66d-2f2333887f6e")
+		(uuid "2e6969f4-2a93-4ff3-bdfd-610d2f143274")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9d0b2d63-c7bb-4d66-978a-b857d007bc73")
+		(uuid "7a432a4d-c13c-435d-b73d-a0d298348ce1")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "211cbe26-cb2b-4e9c-894d-c18f506e5465")
+		(uuid "00e668e3-b5ed-44e5-8df9-d77c61736795")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "02adc10c-0da7-4c00-83f5-c4b6492bd69a")
+		(uuid "ea8a5f05-abfc-4179-b8fb-8ea75bc655e3")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6b838b36-fe7c-492e-8d2c-3bc9917014c1")
+		(uuid "760af3f7-de21-4b9e-9e7b-81fdbef99e8f")
 	)
 	(fp_line
 		(start -25 5)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a5a55696-f900-49ac-9e3e-593b7a867aeb")
+		(uuid "30d8c437-54d0-4113-8e53-338afa4cddf4")
 	)
 	(fp_line
 		(start 0 -5)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "aeb3fbe4-5c06-4af4-bd0c-7eb587ff8293")
+		(uuid "d07fd386-9e5f-401f-8d33-b8dcfbe474c5")
 	)
 	(fp_line
 		(start 25 -5)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "228888ef-e46a-43b2-a199-de254eea7d1d")
+		(uuid "bd6ba31d-24f2-4176-9053-da28a4acff90")
 	)
 	(fp_line
 		(start 25 5)
@@ -104,18 +104,18 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0e2318a5-82d7-45b0-916e-4266c458926d")
+		(uuid "abd66e01-a8bc-4aab-ad7d-0dc034dafbd8")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/MF50100V1-1000U-A99.stp"
+	(model "${KIPRJMOD}/3dmodels/SUNON.step"
 		(offset
-			(xyz 0 5 25)
+			(xyz 0 -5.5 25)
 		)
 		(scale
-			(xyz 1 1 1)
+			(xyz 0.625 0.425 0.625)
 		)
 		(rotate
-			(xyz -0 -90 -180)
+			(xyz -0 -180 -0)
 		)
 	)
 )

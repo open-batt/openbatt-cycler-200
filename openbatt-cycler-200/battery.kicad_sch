@@ -22,8 +22,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -32,6 +36,8 @@
 			)
 			(property "Value" "Conn_01x02"
 				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -40,47 +46,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "~"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x02_1_1"
@@ -746,20 +762,20 @@
 		)
 	)
 	(junction
-		(at 93.98 60.96)
+		(at 162.56 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6c4fcb88-6b72-41f3-b514-5080ee94a1e1")
 	)
 	(junction
-		(at 76.2 60.96)
+		(at 144.78 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef5852c5-7a57-424d-825b-cdd533adb1b5")
 	)
 	(wire
 		(pts
-			(xy 93.98 64.77) (xy 93.98 60.96)
+			(xy 162.56 87.63) (xy 162.56 83.82)
 		)
 		(stroke
 			(width 0)
@@ -770,7 +786,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 63.5) (xy 38.1 63.5)
+			(xy 104.14 86.36) (xy 106.68 86.36)
 		)
 		(stroke
 			(width 0)
@@ -780,7 +796,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 60.96) (xy 93.98 60.96)
+			(xy 144.78 83.82) (xy 162.56 83.82)
 		)
 		(stroke
 			(width 0)
@@ -791,7 +807,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 64.77) (xy 76.2 60.96)
+			(xy 144.78 87.63) (xy 144.78 83.82)
 		)
 		(stroke
 			(width 0)
@@ -802,7 +818,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 60.96) (xy 76.2 60.96)
+			(xy 130.81 83.82) (xy 144.78 83.82)
 		)
 		(stroke
 			(width 0)
@@ -813,7 +829,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 60.96) (xy 54.61 60.96)
+			(xy 104.14 83.82) (xy 123.19 83.82)
 		)
 		(stroke
 			(width 0)
@@ -823,7 +839,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 60.96) (xy 109.22 60.96)
+			(xy 162.56 83.82) (xy 177.8 83.82)
 		)
 		(stroke
 			(width 0)
@@ -833,7 +849,7 @@
 		(uuid "e0e2f3b3-0994-447c-8805-a99c74afa897")
 	)
 	(label "BAT_CONN"
-		(at 39.37 60.96 0)
+		(at 107.95 83.82 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -844,7 +860,7 @@
 	)
 	(hierarchical_label "VBAT"
 		(shape bidirectional)
-		(at 109.22 60.96 0)
+		(at 177.8 83.82 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -857,7 +873,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 93.98 68.58 0)
+		(at 162.56 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -867,7 +883,7 @@
 		(dnp no)
 		(uuid "0135b537-9b98-4107-9822-425863a47cd1")
 		(property "Reference" "C38"
-			(at 97.79 67.69 0)
+			(at 166.37 90.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -878,7 +894,7 @@
 			)
 		)
 		(property "Value" "100n 100V"
-			(at 97.79 69.47 0)
+			(at 166.37 92.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -889,7 +905,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 93.98 68.58 0)
+			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -900,7 +916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 68.58 0)
+			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -911,7 +927,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 68.58 0)
+			(at 162.56 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -921,7 +937,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 93.98 68.58 0)
+			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -932,7 +948,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "GRM188R72A104KA35D"
-			(at 93.98 68.58 0)
+			(at 162.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -959,7 +975,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 63.5 0)
+		(at 106.68 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -969,7 +985,7 @@
 		(dnp no)
 		(uuid "0e6ca172-e000-4c32-9734-f4643f402d10")
 		(property "Reference" "#PWR049"
-			(at 38.1 63.5 0)
+			(at 106.68 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -980,7 +996,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 68.58 0)
+			(at 106.68 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -990,7 +1006,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 63.5 0)
+			(at 106.68 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1001,7 +1017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 63.5 0)
+			(at 106.68 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1012,7 +1028,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 38.1 63.5 0)
+			(at 106.68 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1036,7 +1052,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 58.42 60.96 90)
+		(at 127 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1046,7 +1062,7 @@
 		(dnp no)
 		(uuid "39722f63-b538-411f-8fab-3710bd8aa5c4")
 		(property "Reference" "F2"
-			(at 58.42 55.88 90)
+			(at 127 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1056,7 +1072,7 @@
 			)
 		)
 		(property "Value" "30A"
-			(at 58.42 57.79 90)
+			(at 127 80.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1066,7 +1082,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:Fuse_Littelfuse_NANO2_456_20-30A"
-			(at 58.42 60.96 0)
+			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1077,7 +1093,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 60.96 0)
+			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1088,7 +1104,7 @@
 			)
 		)
 		(property "Description" "Littelfuse NANO2 456 30A 72VDC 500A DC breaking"
-			(at 58.42 60.96 0)
+			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1099,7 +1115,7 @@
 			)
 		)
 		(property "Package" "NANO2 456"
-			(at 58.42 60.96 0)
+			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,7 +1126,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "0456030.ER"
-			(at 58.42 60.96 0)
+			(at 127 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1137,7 +1153,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 30.48 63.5 180)
+		(at 99.06 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1147,7 +1163,7 @@
 		(dnp no)
 		(uuid "630a1117-5c6f-4fb3-b028-8c83601d3418")
 		(property "Reference" "J2"
-			(at 31.75 54.61 0)
+			(at 100.33 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1157,7 +1173,7 @@
 			)
 		)
 		(property "Value" "XT60 M BATTERY"
-			(at 31.75 57.15 0)
+			(at 100.33 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1167,7 +1183,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
-			(at 30.48 63.5 0)
+			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1178,7 +1194,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 63.5 0)
+			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1189,7 +1205,7 @@
 			)
 		)
 		(property "Description" "Amass XT60 male to OpenBMS (input is female), pin1 minus, pin2 plus"
-			(at 30.48 63.5 0)
+			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1200,7 +1216,7 @@
 			)
 		)
 		(property "Package" "XT60"
-			(at 30.48 63.5 0)
+			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1211,7 +1227,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "XT60PW-M"
-			(at 30.48 63.5 0)
+			(at 99.06 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1238,7 +1254,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 76.2 68.58 270)
+		(at 144.78 91.44 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1248,7 +1264,7 @@
 		(dnp no)
 		(uuid "6a3b5363-af5d-4018-b008-2b279c85984f")
 		(property "Reference" "D2"
-			(at 80.01 67.69 90)
+			(at 148.59 90.55 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1259,7 +1275,7 @@
 			)
 		)
 		(property "Value" "P4SMA36A"
-			(at 80.01 69.47 90)
+			(at 148.59 92.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1270,7 +1286,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 76.2 68.58 0)
+			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1281,7 +1297,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 68.58 0)
+			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1292,7 +1308,7 @@
 			)
 		)
 		(property "Description" "400W TVS uni, 30.8V standoff, 36V breakdown, 49.9V clamp"
-			(at 76.2 68.58 0)
+			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1303,7 +1319,7 @@
 			)
 		)
 		(property "Package" "SMA"
-			(at 76.2 68.58 0)
+			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1314,7 +1330,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "P4SMA36A"
-			(at 76.2 68.58 0)
+			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1341,7 +1357,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 72.39 0)
+		(at 162.56 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1351,7 +1367,7 @@
 		(dnp no)
 		(uuid "9fb820d0-af55-4648-accd-6cedbe91a26e")
 		(property "Reference" "#PWR051"
-			(at 93.98 72.39 0)
+			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1362,7 +1378,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 77.47 0)
+			(at 162.56 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1372,7 +1388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 72.39 0)
+			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1383,7 +1399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 72.39 0)
+			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1394,7 +1410,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.98 72.39 0)
+			(at 162.56 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1418,7 +1434,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 72.39 0)
+		(at 144.78 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1428,7 +1444,7 @@
 		(dnp no)
 		(uuid "dd732996-7c36-435e-b773-5927d433580a")
 		(property "Reference" "#PWR050"
-			(at 76.2 72.39 0)
+			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1439,7 +1455,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 77.47 0)
+			(at 144.78 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1449,7 +1465,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 72.39 0)
+			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1460,7 +1476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 72.39 0)
+			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1471,7 +1487,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 72.39 0)
+			(at 144.78 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

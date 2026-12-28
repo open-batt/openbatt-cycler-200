@@ -76,7 +76,40 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_over_copper|250500000|121550000|597477c9-9051-4cf8-81e4-6ba60e6c7caa|76221834-6b5b-4544-86e5-a9d8078a73ab",
+          ""
+        ],
+        [
+          "silk_over_copper|250500000|127450000|aac8086b-17ef-49ae-8de6-5a887bf03819|76221834-6b5b-4544-86e5-a9d8078a73ab",
+          ""
+        ],
+        [
+          "silk_over_copper|250500000|58650000|0904d56b-0cd5-458d-b58c-8f0fa0fec187|bbe24223-e57a-43cc-bcb1-f46bafc9303b",
+          ""
+        ],
+        [
+          "silk_over_copper|250500000|64650000|4dc28d03-fb79-4e72-9d4b-82e501ba92e6|bbe24223-e57a-43cc-bcb1-f46bafc9303b",
+          ""
+        ],
+        [
+          "silk_overlap|250500000|121550000|597477c9-9051-4cf8-81e4-6ba60e6c7caa|be827edb-c130-448b-80b9-b293cdabc6d9",
+          ""
+        ],
+        [
+          "silk_overlap|250500000|127450000|aac8086b-17ef-49ae-8de6-5a887bf03819|be827edb-c130-448b-80b9-b293cdabc6d9",
+          ""
+        ],
+        [
+          "silk_overlap|250500000|58650000|0904d56b-0cd5-458d-b58c-8f0fa0fec187|37add190-1857-4a1c-88d0-2f9b55cb4177",
+          ""
+        ],
+        [
+          "silk_overlap|250500000|64650000|37add190-1857-4a1c-88d0-2f9b55cb4177|4dc28d03-fb79-4e72-9d4b-82e501ba92e6",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -531,7 +564,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -542,7 +575,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1524,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -560,7 +593,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../production/rev_A/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -637,22 +670,94 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Price/Stock",
+          "name": "Arrow Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Part Number",
+          "name": "Arrow Part Number",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },

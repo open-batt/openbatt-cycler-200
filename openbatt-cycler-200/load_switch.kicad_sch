@@ -1788,6 +1788,217 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "custom_library:Nut"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "N"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Nut M3"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "custom_library:Nut_M3_Hex"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Hex nut (hardware, no electrical connection)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw nut hardware M3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Nut_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0) (xy 0.762 1.3198) (xy -0.762 1.3198) (xy -1.524 0) (xy -0.762 -1.3198) (xy 0.762 -1.3198)
+						(xy 1.524 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "custom_library:Screw"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "S"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Screw M3"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "custom_library:Screw_M3x8_PanHead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Machine screw, pan head (hardware, no electrical connection)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw nut hardware M3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_0_1"
+				(polyline
+					(pts
+						(xy -0.762 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy 0 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -2159,86 +2370,86 @@
 		)
 	)
 	(junction
-		(at 146.05 71.12)
+		(at 142.24 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "154c153f-4720-4599-b690-bdba5a02e56f")
 	)
 	(junction
-		(at 104.14 58.42)
+		(at 100.33 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c97ce2e-e7e1-48f2-9c72-9ff6ee77864b")
 	)
 	(junction
-		(at 96.52 160.02)
+		(at 92.71 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56d02d65-d290-4226-93a9-781e5b4cefa6")
 	)
 	(junction
-		(at 109.22 132.08)
+		(at 105.41 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d63aa11-fbfb-4781-b252-a574ad97ce14")
 	)
 	(junction
-		(at 132.08 58.42)
+		(at 128.27 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6629232b-612a-4bdf-a1ee-4df771f0c646")
 	)
 	(junction
-		(at 118.11 71.12)
+		(at 114.3 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e84250d-1bbc-49f8-84b4-8d57d9c526ab")
 	)
 	(junction
-		(at 146.05 58.42)
+		(at 142.24 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7067ee50-5084-49e7-af01-b9cb2af2ffa5")
 	)
 	(junction
-		(at 93.98 58.42)
+		(at 90.17 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8159a29c-ce51-4038-a698-876b21e41c1d")
 	)
 	(junction
-		(at 109.22 149.86)
+		(at 105.41 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8293edbe-6b9f-4280-b185-f742045b7592")
 	)
 	(junction
-		(at 132.08 71.12)
+		(at 128.27 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83d643d5-cbd3-45fb-bf4f-177abc075275")
 	)
 	(junction
-		(at 118.11 58.42)
+		(at 114.3 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84bf4d70-8743-4448-8dcb-bf72b718b62b")
 	)
 	(junction
-		(at 119.38 82.55)
+		(at 115.57 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d910301c-b2d2-4b83-923c-e357a52178ce")
 	)
 	(junction
-		(at 104.14 71.12)
+		(at 100.33 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9fee66d-b1f7-492b-8bd8-07753af9ab18")
 	)
 	(wire
 		(pts
-			(xy 146.05 71.12) (xy 160.02 71.12)
+			(xy 142.24 55.88) (xy 156.21 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2248,7 +2459,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 87.63) (xy 132.08 95.25)
+			(xy 128.27 72.39) (xy 128.27 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2258,7 +2469,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 82.55) (xy 124.46 82.55)
+			(xy 115.57 67.31) (xy 120.65 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2268,7 +2479,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 58.42) (xy 93.98 60.96)
+			(xy 90.17 43.18) (xy 90.17 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2279,7 +2490,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 71.12) (xy 132.08 77.47)
+			(xy 128.27 55.88) (xy 128.27 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2289,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 160.02) (xy 81.28 160.02)
+			(xy 82.55 144.78) (xy 77.47 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2300,7 +2511,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 58.42) (xy 132.08 58.42)
+			(xy 114.3 43.18) (xy 128.27 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2311,7 +2522,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 58.42) (xy 118.11 60.96)
+			(xy 114.3 43.18) (xy 114.3 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2322,7 +2533,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 82.55) (xy 119.38 82.55)
+			(xy 105.41 67.31) (xy 115.57 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2332,7 +2543,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 101.6 82.55)
+			(xy 77.47 67.31) (xy 97.79 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2343,7 +2554,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 71.12) (xy 146.05 71.12)
+			(xy 128.27 55.88) (xy 142.24 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2353,7 +2564,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 160.02) (xy 101.6 160.02)
+			(xy 92.71 144.78) (xy 97.79 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2363,7 +2574,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 58.42) (xy 146.05 60.96)
+			(xy 142.24 43.18) (xy 142.24 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2374,7 +2585,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 132.08) (xy 109.22 149.86)
+			(xy 105.41 116.84) (xy 105.41 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2384,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 58.42) (xy 118.11 58.42)
+			(xy 100.33 43.18) (xy 114.3 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2395,7 +2606,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 68.58) (xy 146.05 71.12)
+			(xy 142.24 53.34) (xy 142.24 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2405,7 +2616,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 58.42) (xy 104.14 58.42)
+			(xy 90.17 43.18) (xy 100.33 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2416,7 +2627,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 68.58) (xy 132.08 71.12)
+			(xy 128.27 53.34) (xy 128.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2426,7 +2637,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 92.71) (xy 119.38 95.25)
+			(xy 115.57 77.47) (xy 115.57 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2436,7 +2647,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 58.42) (xy 132.08 60.96)
+			(xy 128.27 43.18) (xy 128.27 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2447,7 +2658,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 60.96) (xy 104.14 58.42)
+			(xy 100.33 45.72) (xy 100.33 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2458,7 +2669,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 132.08) (xy 109.22 132.08)
+			(xy 113.03 116.84) (xy 105.41 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2468,7 +2679,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 160.02) (xy 96.52 160.02)
+			(xy 90.17 144.78) (xy 92.71 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2478,7 +2689,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 68.58) (xy 104.14 71.12)
+			(xy 100.33 53.34) (xy 100.33 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2488,7 +2699,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 119.38) (xy 109.22 119.38)
+			(xy 113.03 104.14) (xy 105.41 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2498,7 +2709,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 71.12) (xy 104.14 71.12)
+			(xy 90.17 55.88) (xy 100.33 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2508,7 +2719,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 149.86) (xy 109.22 149.86)
+			(xy 97.79 134.62) (xy 105.41 134.62)
 		)
 		(stroke
 			(width 0)
@@ -2518,7 +2729,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 58.42) (xy 146.05 58.42)
+			(xy 128.27 43.18) (xy 142.24 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2529,7 +2740,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 58.42) (xy 160.02 58.42)
+			(xy 142.24 43.18) (xy 156.21 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2540,7 +2751,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 82.55) (xy 119.38 85.09)
+			(xy 115.57 67.31) (xy 115.57 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2550,7 +2761,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 71.12) (xy 93.98 68.58)
+			(xy 90.17 55.88) (xy 90.17 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2560,7 +2771,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 58.42) (xy 93.98 58.42)
+			(xy 71.12 43.18) (xy 90.17 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2571,7 +2782,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 71.12) (xy 118.11 71.12)
+			(xy 100.33 55.88) (xy 114.3 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2581,7 +2792,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 68.58) (xy 160.02 71.12)
+			(xy 156.21 53.34) (xy 156.21 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +2802,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 119.38) (xy 109.22 132.08)
+			(xy 105.41 104.14) (xy 105.41 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2601,7 +2812,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 58.42) (xy 160.02 60.96)
+			(xy 156.21 43.18) (xy 156.21 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2612,7 +2823,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 68.58) (xy 118.11 71.12)
+			(xy 114.3 53.34) (xy 114.3 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2622,7 +2833,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 71.12) (xy 132.08 71.12)
+			(xy 114.3 55.88) (xy 128.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2632,7 +2843,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 129.54) (xy 114.3 129.54)
+			(xy 113.03 114.3) (xy 110.49 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2642,7 +2853,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 116.84) (xy 114.3 116.84)
+			(xy 113.03 101.6) (xy 110.49 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2652,7 +2863,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 149.86) (xy 109.22 154.94)
+			(xy 105.41 134.62) (xy 105.41 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2661,7 +2872,7 @@
 		(uuid "f451a042-d133-442a-a562-562c22f1fb7c")
 	)
 	(label "LOAD"
-		(at 96.52 71.12 0)
+		(at 92.71 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2672,7 +2883,7 @@
 	)
 	(hierarchical_label "LOAD_EN"
 		(shape input)
-		(at 81.28 82.55 180)
+		(at 77.47 67.31 180)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2685,7 +2896,7 @@
 	)
 	(hierarchical_label "VSYS"
 		(shape input)
-		(at 74.93 58.42 180)
+		(at 71.12 43.18 180)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2698,7 +2909,7 @@
 	)
 	(hierarchical_label "FAN_EN"
 		(shape input)
-		(at 81.28 160.02 180)
+		(at 77.47 144.78 180)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2710,39 +2921,41 @@
 		(uuid "86f2fec4-3485-4f68-b877-516024857556")
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 114.3 116.84 0)
+		(lib_id "custom_library:Nut")
+		(at 194.31 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "0ecc2c66-1d03-4a42-bf95-2266b327a35a")
-		(property "Reference" "#PWR054"
-			(at 114.3 116.84 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "00bf0782-fcfb-484e-b085-b76deac926ea")
+		(property "Reference" "N3"
+			(at 196.85 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+5V"
-			(at 114.3 113.03 0)
+		(property "Value" "Nut M3"
+			(at 196.85 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 114.3 116.84 0)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 194.31 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2753,7 +2966,201 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 116.84 0)
+			(at 194.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B3: bracket to PCB, nut on bottom"
+			(at 194.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 194.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 194.31 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:Nut")
+		(at 176.53 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0549cb28-9dfb-43e4-85b0-bdb0b4ba0e46")
+		(property "Reference" "N2"
+			(at 179.07 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Nut M3"
+			(at 179.07 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B2: bracket to PCB, nut on bottom"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 110.49 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ecc2c66-1d03-4a42-bf95-2266b327a35a")
+		(property "Reference" "#PWR054"
+			(at 110.49 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 110.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2764,7 +3171,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 116.84 0)
+			(at 110.49 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +3195,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Filled")
-		(at 93.98 64.77 270)
+		(at 90.17 49.53 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2798,7 +3205,7 @@
 		(dnp no)
 		(uuid "0f110e25-dd5e-4390-b9ae-119ac05f3cf8")
 		(property "Reference" "D3"
-			(at 79.502 64.008 90)
+			(at 75.692 48.768 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2809,7 +3216,7 @@
 			)
 		)
 		(property "Value" "STPS2H100A"
-			(at 79.502 66.294 90)
+			(at 75.692 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2820,7 +3227,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:DIOM5126X265N"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2831,7 +3238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2842,7 +3249,7 @@
 			)
 		)
 		(property "Description" "Diode, filled shape"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2853,7 +3260,7 @@
 			)
 		)
 		(property "Package" "SMA"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2864,7 +3271,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +3282,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2886,7 +3293,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "STPS2H100A"
-			(at 93.98 64.77 0)
+			(at 90.17 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2913,7 +3320,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 121.92 129.54 0)
+		(at 118.11 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2923,7 +3330,7 @@
 		(dnp no)
 		(uuid "138f52c2-b342-4c39-98ea-d4c12cc94390")
 		(property "Reference" "J4"
-			(at 124.46 129.92 0)
+			(at 120.65 114.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2934,7 +3341,7 @@
 			)
 		)
 		(property "Value" "FAN 5V wire pads"
-			(at 124.46 131.7 0)
+			(at 120.65 116.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2945,7 +3352,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:SolderWire_1x02_P2.54mm_D1.0mm"
-			(at 121.92 129.54 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2956,7 +3363,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 129.54 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2967,7 +3374,7 @@
 			)
 		)
 		(property "Description" "solder pads for fan wires: 1=+5V (red), 2=switched GND (black); Sunon MF50100V1-1000U-A99"
-			(at 121.92 129.54 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2978,7 +3385,7 @@
 			)
 		)
 		(property "Package" "Wire pads 2.54mm"
-			(at 121.92 129.54 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2989,7 +3396,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 121.92 129.54 0)
+			(at 118.11 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3015,18 +3422,19 @@
 		)
 	)
 	(symbol
-		(lib_id "custom_library:633")
-		(at 170.18 119.38 0)
+		(lib_id "custom_library:Screw")
+		(at 176.53 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "25c83387-ba6c-4671-844c-84387b994abd")
-		(property "Reference" "B1"
-			(at 174.625 117.221 0)
+		(fields_autoplaced yes)
+		(uuid "19cb947f-2b85-45f4-b363-2b7dbfb13bc0")
+		(property "Reference" "S16"
+			(at 179.07 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3036,8 +3444,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "L mounting bracket"
-			(at 174.625 118.999 0)
+		(property "Value" "Screw M3x8"
+			(at 179.07 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3047,8 +3455,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "custom_library:633"
-			(at 170.18 119.38 0)
+		(property "Footprint" "custom_library:Screw_M3x8_PanHead"
+			(at 176.53 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3059,7 +3467,202 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 119.38 0)
+			(at 176.53 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B2: bracket to PCB, head on bracket (top)"
+			(at 176.53 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x8 pan head"
+			(at 176.53 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MPMS 003 0008 PH"
+			(at 176.53 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:Screw")
+		(at 194.31 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21ec7397-e924-4891-904d-6e5da2c105f3")
+		(property "Reference" "S17"
+			(at 196.85 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw M3x8"
+			(at 196.85 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Screw_M3x8_PanHead"
+			(at 194.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B3: bracket to PCB, head on bracket (top)"
+			(at 194.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x8 pan head"
+			(at 194.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MPMS 003 0008 PH"
+			(at 194.31 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:633")
+		(at 166.37 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25c83387-ba6c-4671-844c-84387b994abd")
+		(property "Reference" "B1"
+			(at 170.815 101.981 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "L mounting bracket"
+			(at 170.815 103.759 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:633"
+			(at 166.37 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,7 +3673,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 170.18 119.38 0)
+			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3081,7 +3684,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "633"
-			(at 170.18 119.38 0)
+			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3092,7 +3695,7 @@
 			)
 		)
 		(property "Package" "L bracket"
-			(at 170.18 119.38 0)
+			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3112,39 +3715,41 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 109.22 165.1 0)
+		(lib_id "custom_library:Screw")
+		(at 212.09 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "4ba3d29b-1fae-40b8-aede-b6011ac10f12")
-		(property "Reference" "#PWR057"
-			(at 109.22 165.1 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "3090145c-8576-412a-b3b7-e6cd3ad4736d")
+		(property "Reference" "S22"
+			(at 214.63 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 109.22 170.18 0)
+		(property "Value" "Screw M3x16"
+			(at 214.63 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 165.1 0)
+		(property "Footprint" "custom_library:Screw_M3x16_PanHead"
+			(at 212.09 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3155,7 +3760,103 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 165.1 0)
+			(at 212.09 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B4: bracket to fan, head inside bracket"
+			(at 212.09 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x16 pan head"
+			(at 212.09 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "29316"
+			(at 212.09 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ba3d29b-1fae-40b8-aede-b6011ac10f12")
+		(property "Reference" "#PWR057"
+			(at 105.41 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3867,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 165.1 0)
+			(at 105.41 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3189,18 +3890,19 @@
 		)
 	)
 	(symbol
-		(lib_id "custom_library:633")
-		(at 200.66 132.08 0)
+		(lib_id "custom_library:Screw")
+		(at 176.53 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "534fc002-e242-4b8e-89d4-0547115bd519")
-		(property "Reference" "B4"
-			(at 205.105 129.921 0)
+		(fields_autoplaced yes)
+		(uuid "532f1c08-f3f0-46c4-8c8c-bce19580351a")
+		(property "Reference" "S20"
+			(at 179.07 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3210,8 +3912,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "L mounting bracket"
-			(at 205.105 131.699 0)
+		(property "Value" "Screw M3x16"
+			(at 179.07 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3221,8 +3923,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "custom_library:633"
-			(at 200.66 132.08 0)
+		(property "Footprint" "custom_library:Screw_M3x16_PanHead"
+			(at 176.53 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3233,7 +3935,104 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 132.08 0)
+			(at 176.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B2: bracket to fan, head inside bracket"
+			(at 176.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x16 pan head"
+			(at 176.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "29316"
+			(at 176.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:633")
+		(at 196.85 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "534fc002-e242-4b8e-89d4-0547115bd519")
+		(property "Reference" "B4"
+			(at 201.295 114.681 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "L mounting bracket"
+			(at 201.295 116.459 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:633"
+			(at 196.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3244,7 +4043,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 132.08 0)
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3255,7 +4054,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "633"
-			(at 200.66 132.08 0)
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3266,7 +4065,7 @@
 			)
 		)
 		(property "Package" "L bracket"
-			(at 200.66 132.08 0)
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3287,7 +4086,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 88.9 0)
+		(at 115.57 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3297,7 +4096,7 @@
 		(dnp no)
 		(uuid "5953823f-87ef-4302-a0f5-3312844569a2")
 		(property "Reference" "R27"
-			(at 121.92 88.011 0)
+			(at 118.11 72.771 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3308,7 +4107,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 121.92 89.789 0)
+			(at 118.11 74.549 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3319,7 +4118,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 119.38 88.9 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3330,7 +4129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 88.9 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +4140,7 @@
 			)
 		)
 		(property "Description" "gate pull-down, FET off if driver unpowered"
-			(at 119.38 88.9 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,7 +4151,18 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 119.38 88.9 0)
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603FRE0710KL"
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3379,7 +4189,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 101.6 146.05 270)
+		(at 97.79 130.81 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3389,7 +4199,7 @@
 		(dnp no)
 		(uuid "5af737fd-0dc2-4144-b9ad-3fa4ab5e0cc9")
 		(property "Reference" "D4"
-			(at 97.79 145.16 90)
+			(at 93.98 129.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3400,7 +4210,7 @@
 			)
 		)
 		(property "Value" "B5819W"
-			(at 97.79 146.94 90)
+			(at 93.98 131.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3411,7 +4221,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 101.6 146.05 0)
+			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3422,7 +4232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 146.05 0)
+			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,7 +4243,7 @@
 			)
 		)
 		(property "Description" "fan flyback"
-			(at 101.6 146.05 0)
+			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3444,7 +4254,7 @@
 			)
 		)
 		(property "Package" "SOD-123"
-			(at 101.6 146.05 0)
+			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +4265,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "B5819W"
-			(at 101.6 146.05 0)
+			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3482,7 +4292,7 @@
 	)
 	(symbol
 		(lib_id "custom_library:633")
-		(at 200.66 119.38 0)
+		(at 196.85 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3492,7 +4302,7 @@
 		(dnp no)
 		(uuid "5eb03165-54d6-4a9a-903d-3e7de96342d7")
 		(property "Reference" "B2"
-			(at 205.105 117.221 0)
+			(at 201.295 101.981 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3503,7 +4313,7 @@
 			)
 		)
 		(property "Value" "L mounting bracket"
-			(at 205.105 118.999 0)
+			(at 201.295 103.759 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3514,7 +4324,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:633"
-			(at 200.66 119.38 0)
+			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +4335,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 119.38 0)
+			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +4346,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 119.38 0)
+			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +4357,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "633"
-			(at 200.66 119.38 0)
+			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,7 +4368,7 @@
 			)
 		)
 		(property "Package" "L bracket"
-			(at 200.66 119.38 0)
+			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3579,7 +4389,7 @@
 	)
 	(symbol
 		(lib_id "Device:Heater")
-		(at 160.02 64.77 180)
+		(at 156.21 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3590,7 +4400,7 @@
 		(fields_autoplaced yes)
 		(uuid "609ffb18-ca3c-4692-bce5-2ff65b2e6aaf")
 		(property "Reference" "R25"
-			(at 162.56 63.4999 0)
+			(at 158.75 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3601,7 +4411,7 @@
 			)
 		)
 		(property "Value" "50R 50W"
-			(at 162.56 66.0399 0)
+			(at 158.75 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3612,7 +4422,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:L50J50RE"
-			(at 161.798 64.77 90)
+			(at 157.988 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3623,7 +4433,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 64.77 0)
+			(at 156.21 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3634,7 +4444,7 @@
 			)
 		)
 		(property "Description" "Resistive heater"
-			(at 160.02 64.77 0)
+			(at 156.21 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3645,7 +4455,7 @@
 			)
 		)
 		(property "Package" "Chassis mount"
-			(at 161.798 64.77 90)
+			(at 157.988 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3656,7 +4466,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "L50J50RE"
-			(at 160.02 64.77 0)
+			(at 156.21 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3683,7 +4493,7 @@
 	)
 	(symbol
 		(lib_id "custom_library:633")
-		(at 170.18 132.08 0)
+		(at 166.37 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3693,7 +4503,7 @@
 		(dnp no)
 		(uuid "60ba6869-7f60-4466-a424-0ef4e9ae101f")
 		(property "Reference" "B3"
-			(at 174.625 129.921 0)
+			(at 170.815 114.681 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3704,7 +4514,7 @@
 			)
 		)
 		(property "Value" "L mounting bracket"
-			(at 174.625 131.699 0)
+			(at 170.815 116.459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3715,7 +4525,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:633"
-			(at 170.18 132.08 0)
+			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3726,7 +4536,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 132.08 0)
+			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3737,7 +4547,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 170.18 132.08 0)
+			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3748,7 +4558,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "633"
-			(at 170.18 132.08 0)
+			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3759,7 +4569,7 @@
 			)
 		)
 		(property "Package" "L bracket"
-			(at 170.18 132.08 0)
+			(at 166.37 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3779,18 +4589,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:AO3400A")
-		(at 106.68 160.02 0)
+		(lib_id "custom_library:Nut")
+		(at 158.75 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "738b89ae-f21e-4a39-8ba7-242a52121e1f")
-		(property "Reference" "Q8"
-			(at 113.03 159.13 0)
+		(fields_autoplaced yes)
+		(uuid "64424692-4a68-4152-b41c-9576dfd81a14")
+		(property "Reference" "N1"
+			(at 161.29 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3800,8 +4611,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
-			(at 113.03 160.91 0)
+		(property "Value" "Nut M3"
+			(at 161.29 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3811,8 +4622,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 106.68 160.02 0)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 158.75 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3823,7 +4634,104 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 160.02 0)
+			(at 158.75 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B1: bracket to PCB, nut on bottom"
+			(at 158.75 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 158.75 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 158.75 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 102.87 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "738b89ae-f21e-4a39-8ba7-242a52121e1f")
+		(property "Reference" "Q8"
+			(at 109.22 143.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 109.22 145.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 102.87 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3834,7 +4742,7 @@
 			)
 		)
 		(property "Description" "fan low-side switch, load fans"
-			(at 106.68 160.02 0)
+			(at 102.87 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3845,7 +4753,7 @@
 			)
 		)
 		(property "Package" "SOT-23"
-			(at 106.68 160.02 0)
+			(at 102.87 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,7 +4764,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "AO3400A"
-			(at 106.68 160.02 0)
+			(at 102.87 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3885,38 +4793,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Q_NMOS")
-		(at 129.54 82.55 0)
+		(lib_id "custom_library:Nut")
+		(at 158.75 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "788d9052-61c1-4fc6-9cb6-22e413e1a101")
-		(property "Reference" "Q7"
-			(at 136.144 82.042 0)
+		(fields_autoplaced yes)
+		(uuid "77a2c14a-abbf-4334-a9f9-07252ca85029")
+		(property "Reference" "N5"
+			(at 161.29 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "SIR680LDP"
-			(at 139.954 84.328 0)
+		(property "Value" "Nut M3"
+			(at 161.29 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "custom_library:SI7141DPT1GE3"
-			(at 129.54 82.55 0)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 158.75 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3927,7 +4838,102 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 82.55 0)
+			(at 158.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B1: bracket to fan, nut on fan far side"
+			(at 158.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 158.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 158.75 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS")
+		(at 125.73 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "788d9052-61c1-4fc6-9cb6-22e413e1a101")
+		(property "Reference" "Q7"
+			(at 132.334 66.802 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SIR680LDP"
+			(at 136.144 69.088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "custom_library:SI7141DPT1GE3"
+			(at 125.73 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,7 +4944,7 @@
 			)
 		)
 		(property "Description" "low-side load switch"
-			(at 129.54 82.55 0)
+			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,7 +4955,7 @@
 			)
 		)
 		(property "Package" "PowerPAK SO-8"
-			(at 129.54 82.55 0)
+			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +4966,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "SIR680LDP-T1-RE3"
-			(at 129.54 82.55 0)
+			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3990,7 +4996,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 95.25 0)
+		(at 115.57 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4000,7 +5006,7 @@
 		(dnp no)
 		(uuid "792c8d50-6fea-42b7-8009-5bb8a5a19062")
 		(property "Reference" "#PWR052"
-			(at 119.38 101.6 0)
+			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4011,7 +5017,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 100.33 0)
+			(at 115.57 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4021,7 +5027,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 95.25 0)
+			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4032,7 +5038,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 95.25 0)
+			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +5049,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 95.25 0)
+			(at 115.57 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4066,7 +5072,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 114.3 129.54 0)
+		(at 110.49 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4076,7 +5082,7 @@
 		(dnp no)
 		(uuid "7fa5dff4-aa26-4ec2-b6a6-5c33e6576215")
 		(property "Reference" "#PWR055"
-			(at 114.3 129.54 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4087,7 +5093,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 114.3 125.73 0)
+			(at 110.49 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4097,7 +5103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 129.54 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4108,7 +5114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 129.54 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4119,7 +5125,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 129.54 0)
+			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,7 +5149,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 132.08 95.25 0)
+		(at 128.27 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4153,7 +5159,7 @@
 		(dnp no)
 		(uuid "8d790e1a-8b5b-4747-ab48-67600b88db59")
 		(property "Reference" "#PWR053"
-			(at 132.08 101.6 0)
+			(at 128.27 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4164,7 +5170,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 100.33 0)
+			(at 128.27 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4174,7 +5180,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 95.25 0)
+			(at 128.27 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4185,7 +5191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 95.25 0)
+			(at 128.27 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4196,7 +5202,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 95.25 0)
+			(at 128.27 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4218,18 +5224,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 105.41 82.55 90)
+		(lib_id "custom_library:Nut")
+		(at 212.09 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "aa70c867-f221-4013-b6d8-3b8f2800f74a")
-		(property "Reference" "R26"
-			(at 106.426 78.232 90)
+		(fields_autoplaced yes)
+		(uuid "99a987da-3b3e-4bb3-9fe2-e21864e9f55e")
+		(property "Reference" "N4"
+			(at 214.63 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4239,8 +5246,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
-			(at 107.696 80.264 90)
+		(property "Value" "Nut M3"
+			(at 214.63 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4250,8 +5257,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 105.41 82.55 0)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 212.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4262,7 +5269,104 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 82.55 0)
+			(at 212.09 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B4: bracket to PCB, nut on bottom"
+			(at 212.09 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 212.09 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 212.09 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa70c867-f221-4013-b6d8-3b8f2800f74a")
+		(property "Reference" "R26"
+			(at 102.616 62.992 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100R"
+			(at 103.886 65.024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 101.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4273,7 +5377,7 @@
 			)
 		)
 		(property "Description" "gate pull-down, FET off if driver unpowered"
-			(at 105.41 82.55 0)
+			(at 101.6 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4284,7 +5388,18 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 105.41 82.55 0)
+			(at 101.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603FRE07100RL"
+			(at 101.6 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4311,7 +5426,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 167.64 0)
+		(at 92.71 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4321,7 +5436,7 @@
 		(dnp no)
 		(uuid "ae417b81-1e82-4a02-871b-f5813426725e")
 		(property "Reference" "#PWR058"
-			(at 96.52 167.64 0)
+			(at 92.71 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,7 +5447,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 172.72 0)
+			(at 92.71 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4342,7 +5457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 167.64 0)
+			(at 92.71 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,7 +5468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 167.64 0)
+			(at 92.71 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +5479,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 167.64 0)
+			(at 92.71 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4387,38 +5502,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 90.17 160.02 90)
+		(lib_id "custom_library:Nut")
+		(at 212.09 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "b09e34af-e731-4c32-ac54-bea4f3d346b1")
-		(property "Reference" "R28"
-			(at 90.17 156.21 90)
+		(fields_autoplaced yes)
+		(uuid "af7b8fcb-6f18-4f73-9ddb-b73117e3e25c")
+		(property "Reference" "N8"
+			(at 214.63 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "100"
-			(at 90.17 157.73 90)
+		(property "Value" "Nut M3"
+			(at 214.63 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 90.17 160.02 0)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 212.09 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4429,7 +5547,102 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 160.02 0)
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B4: bracket to fan, nut on fan far side"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 212.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 86.36 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b09e34af-e731-4c32-ac54-bea4f3d346b1")
+		(property "Reference" "R28"
+			(at 86.36 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 86.36 142.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 86.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4440,7 +5653,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 160.02 0)
+			(at 86.36 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4450,7 +5663,18 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 90.17 160.02 0)
+			(at 86.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603FRE07100RL"
+			(at 86.36 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,41 +5700,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Heater")
-		(at 104.14 64.77 180)
+		(lib_id "custom_library:Screw")
+		(at 212.09 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bc51ae4d-f25e-4751-9c8f-d6dc29f7f26f")
-		(property "Reference" "R21"
-			(at 106.68 63.4999 0)
+		(uuid "ba45b934-de3f-4ffa-a44d-d43800bc2cb1")
+		(property "Reference" "S18"
+			(at 214.63 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "50R 50W"
-			(at 106.68 66.0399 0)
+		(property "Value" "Screw M3x8"
+			(at 214.63 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "custom_library:L50J50RE"
-			(at 105.918 64.77 90)
+		(property "Footprint" "custom_library:Screw_M3x8_PanHead"
+			(at 212.09 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,7 +5745,105 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 64.77 0)
+			(at 212.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B4: bracket to PCB, head on bracket (top)"
+			(at 212.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x8 pan head"
+			(at 212.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MPMS 003 0008 PH"
+			(at 212.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Heater")
+		(at 100.33 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc51ae4d-f25e-4751-9c8f-d6dc29f7f26f")
+		(property "Reference" "R21"
+			(at 102.87 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "50R 50W"
+			(at 102.87 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "custom_library:L50J50RE"
+			(at 102.108 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4532,7 +5854,7 @@
 			)
 		)
 		(property "Description" "Resistive heater"
-			(at 104.14 64.77 0)
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4543,7 +5865,7 @@
 			)
 		)
 		(property "Package" "Chassis mount"
-			(at 105.918 64.77 90)
+			(at 102.108 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4554,7 +5876,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "L50J50RE"
-			(at 104.14 64.77 0)
+			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,7 +5903,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 101.6 142.24 0)
+		(at 97.79 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4591,7 +5913,7 @@
 		(dnp no)
 		(uuid "be0a7895-b522-4735-bc2a-394505f8d0ae")
 		(property "Reference" "#PWR056"
-			(at 101.6 142.24 0)
+			(at 97.79 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4602,7 +5924,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 101.6 138.43 0)
+			(at 97.79 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4612,7 +5934,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 142.24 0)
+			(at 97.79 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4623,7 +5945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 142.24 0)
+			(at 97.79 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4634,7 +5956,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 142.24 0)
+			(at 97.79 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4658,7 +5980,7 @@
 	)
 	(symbol
 		(lib_id "Device:Heater")
-		(at 118.11 64.77 180)
+		(at 114.3 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4669,7 +5991,7 @@
 		(fields_autoplaced yes)
 		(uuid "be5fd9e8-5581-4550-9fbc-4dfb431df754")
 		(property "Reference" "R22"
-			(at 120.65 63.4999 0)
+			(at 116.84 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4680,7 +6002,7 @@
 			)
 		)
 		(property "Value" "50R 50W"
-			(at 120.65 66.0399 0)
+			(at 116.84 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4691,7 +6013,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:L50J50RE"
-			(at 119.888 64.77 90)
+			(at 116.078 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4702,7 +6024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 64.77 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4713,7 +6035,7 @@
 			)
 		)
 		(property "Description" "Resistive heater"
-			(at 118.11 64.77 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4724,7 +6046,7 @@
 			)
 		)
 		(property "Package" "Chassis mount"
-			(at 119.888 64.77 90)
+			(at 116.078 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4735,7 +6057,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "L50J50RE"
-			(at 118.11 64.77 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4761,41 +6083,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Heater")
-		(at 132.08 64.77 180)
+		(lib_id "custom_library:Nut")
+		(at 194.31 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c745f7b8-5903-41e5-89e4-73fb1bdfad2c")
-		(property "Reference" "R23"
-			(at 134.62 63.4999 0)
+		(uuid "bfdf41b6-89a8-4941-bd67-0219ffae8c4d")
+		(property "Reference" "N7"
+			(at 196.85 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "50R 50W"
-			(at 134.62 66.0399 0)
+		(property "Value" "Nut M3"
+			(at 196.85 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "custom_library:L50J50RE"
-			(at 133.858 64.77 90)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 194.31 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4806,7 +6128,203 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 64.77 0)
+			(at 194.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B3: bracket to fan, nut on fan far side"
+			(at 194.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 194.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 194.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:Screw")
+		(at 158.75 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c44a5655-1162-4112-8076-37802ce7a672")
+		(property "Reference" "S19"
+			(at 161.29 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw M3x16"
+			(at 161.29 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Screw_M3x16_PanHead"
+			(at 158.75 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B1: bracket to fan, head inside bracket"
+			(at 158.75 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x16 pan head"
+			(at 158.75 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "29316"
+			(at 158.75 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Heater")
+		(at 128.27 49.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c745f7b8-5903-41e5-89e4-73fb1bdfad2c")
+		(property "Reference" "R23"
+			(at 130.81 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "50R 50W"
+			(at 130.81 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "custom_library:L50J50RE"
+			(at 130.048 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4817,7 +6335,7 @@
 			)
 		)
 		(property "Description" "Resistive heater"
-			(at 132.08 64.77 0)
+			(at 128.27 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4828,7 +6346,7 @@
 			)
 		)
 		(property "Package" "Chassis mount"
-			(at 133.858 64.77 90)
+			(at 130.048 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +6357,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "L50J50RE"
-			(at 132.08 64.77 0)
+			(at 128.27 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4866,7 +6384,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 96.52 163.83 0)
+		(at 92.71 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4876,7 +6394,7 @@
 		(dnp no)
 		(uuid "cda5caa0-9284-4f19-8072-00c5fa73e9f9")
 		(property "Reference" "R29"
-			(at 93.98 162.94 0)
+			(at 90.17 147.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4887,7 +6405,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 93.98 164.72 0)
+			(at 90.17 149.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4898,7 +6416,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 96.52 163.83 0)
+			(at 92.71 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4909,7 +6427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 163.83 0)
+			(at 92.71 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4920,7 +6438,7 @@
 			)
 		)
 		(property "Description" "fans off by default"
-			(at 96.52 163.83 0)
+			(at 92.71 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4931,7 +6449,18 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 96.52 163.83 0)
+			(at 92.71 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603FRE07100KL"
+			(at 92.71 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4958,7 +6487,7 @@
 	)
 	(symbol
 		(lib_id "Device:Heater")
-		(at 146.05 64.77 180)
+		(at 142.24 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4969,7 +6498,7 @@
 		(fields_autoplaced yes)
 		(uuid "cec98e87-b5d7-4cf1-91e3-8652b21a5dd7")
 		(property "Reference" "R24"
-			(at 148.59 63.4999 0)
+			(at 144.78 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4980,7 +6509,7 @@
 			)
 		)
 		(property "Value" "50R 50W"
-			(at 148.59 66.0399 0)
+			(at 144.78 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4991,7 +6520,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:L50J50RE"
-			(at 147.828 64.77 90)
+			(at 144.018 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +6531,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 64.77 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5013,7 +6542,7 @@
 			)
 		)
 		(property "Description" "Resistive heater"
-			(at 146.05 64.77 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +6553,7 @@
 			)
 		)
 		(property "Package" "Chassis mount"
-			(at 147.828 64.77 90)
+			(at 144.018 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +6564,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "L50J50RE"
-			(at 146.05 64.77 0)
+			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,8 +6590,106 @@
 		)
 	)
 	(symbol
+		(lib_id "custom_library:Screw")
+		(at 194.31 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf7208ab-3eaa-4af7-a7a0-8c0830628898")
+		(property "Reference" "S21"
+			(at 196.85 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw M3x16"
+			(at 196.85 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Screw_M3x16_PanHead"
+			(at 194.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B3: bracket to fan, head inside bracket"
+			(at 194.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x16 pan head"
+			(at 194.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "29316"
+			(at 194.31 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "custom_library:MF50100V1-1000U-A99")
-		(at 147.32 118.11 0)
+		(at 143.51 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5072,7 +6699,7 @@
 		(dnp no)
 		(uuid "cfc6745a-fcd0-4d4a-9ebd-fbfe66709fc5")
 		(property "Reference" "M1"
-			(at 153.67 117.221 0)
+			(at 149.86 101.981 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5083,7 +6710,7 @@
 			)
 		)
 		(property "Value" "Fan 50mm"
-			(at 153.67 118.999 0)
+			(at 149.86 103.759 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5094,7 +6721,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:MF50100V1-1000U-A99"
-			(at 147.32 118.11 0)
+			(at 143.51 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5105,7 +6732,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 147.32 118.11 0)
+			(at 143.51 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,7 +6743,7 @@
 			)
 		)
 		(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
-			(at 147.32 118.11 0)
+			(at 143.51 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5127,7 +6754,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
-			(at 147.32 118.11 0)
+			(at 143.51 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +6765,7 @@
 			)
 		)
 		(property "Package" "50x50x10mm"
-			(at 147.32 118.11 0)
+			(at 143.51 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +6786,7 @@
 	)
 	(symbol
 		(lib_id "custom_library:MF50100V1-1000U-A99")
-		(at 147.32 130.81 0)
+		(at 143.51 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5169,7 +6796,7 @@
 		(dnp no)
 		(uuid "e5a00c01-9b4f-4332-a824-c5d6572ae700")
 		(property "Reference" "M2"
-			(at 153.67 129.921 0)
+			(at 149.86 114.681 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5180,7 +6807,7 @@
 			)
 		)
 		(property "Value" "Fan 50mm"
-			(at 153.67 131.699 0)
+			(at 149.86 116.459 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5191,7 +6818,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:MF50100V1-1000U-A99"
-			(at 147.32 130.81 0)
+			(at 143.51 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5202,7 +6829,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 147.32 130.81 0)
+			(at 143.51 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5213,7 +6840,7 @@
 			)
 		)
 		(property "Description" "Sunon 5V 155mA 50x50x10 fan, wire leads, no PWM/tach"
-			(at 147.32 130.81 0)
+			(at 143.51 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5224,7 +6851,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MF50100V1-1000U-A99"
-			(at 147.32 130.81 0)
+			(at 143.51 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5235,7 +6862,7 @@
 			)
 		)
 		(property "Package" "50x50x10mm"
-			(at 147.32 130.81 0)
+			(at 143.51 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5256,7 +6883,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 121.92 116.84 0)
+		(at 118.11 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5266,7 +6893,7 @@
 		(dnp no)
 		(uuid "e8258b0c-d9c5-4c93-932a-52e7c902c874")
 		(property "Reference" "J3"
-			(at 124.46 117.22 0)
+			(at 120.65 101.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5277,7 +6904,7 @@
 			)
 		)
 		(property "Value" "FAN 5V wire pads"
-			(at 124.46 119 0)
+			(at 120.65 103.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5288,7 +6915,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:SolderWire_1x02_P2.54mm_D1.0mm"
-			(at 121.92 116.84 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,7 +6926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 116.84 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +6937,7 @@
 			)
 		)
 		(property "Description" "solder pads for fan wires: 1=+5V (red), 2=switched GND (black); Sunon MF50100V1-1000U-A99"
-			(at 121.92 116.84 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5321,7 +6948,7 @@
 			)
 		)
 		(property "Package" "Wire pads 2.54mm"
-			(at 121.92 116.84 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,7 +6959,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 121.92 116.84 0)
+			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5352,6 +6979,202 @@
 			(project "openbatt-cycler-200"
 				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:Screw")
+		(at 158.75 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f398d58b-490d-4cc3-b081-c11542f9562c")
+		(property "Reference" "S15"
+			(at 161.29 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw M3x8"
+			(at 161.29 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Screw_M3x8_PanHead"
+			(at 158.75 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B1: bracket to PCB, head on bracket (top)"
+			(at 158.75 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3x8 pan head"
+			(at 158.75 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MPMS 003 0008 PH"
+			(at 158.75 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "S15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "custom_library:Nut")
+		(at 176.53 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f446955e-7366-4b22-b1e7-d7ea3712cf80")
+		(property "Reference" "N6"
+			(at 179.07 143.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Nut M3"
+			(at 179.07 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom_library:Nut_M3_Hex"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "B2: bracket to fan, nut on fan far side"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "M3 hex nut"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MHNZ 003"
+			(at 176.53 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "openbatt-cycler-200"
+				(path "/8372b0e2-5a63-4d65-97c3-fb39796fbf68/5d35639e-1cf5-48d0-960a-0c4f64ae61b9"
+					(reference "N6")
 					(unit 1)
 				)
 			)
